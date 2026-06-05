@@ -1,0 +1,150 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 5485 >>
+stream
+BT /F2 17 Tf 50 800 Td (Forecasting-Methodenbericht fuer Kolies- und Wochenprognosen) Tj ET
+BT /F1 10 Tf 50 776 Td (Stand: 2026-06-05 | Testdesign: Train 2021-2022, Test 2023) Tj ET
+BT /F1 10 Tf 50 754 Td (Ziel des Modells ist eine belastbare operative Prognose fuer ausgehende Kolies. Die aktuelle Demo) Tj ET
+BT /F1 10 Tf 50 740 Td (verwendet synthetische Excel-Daten mit drei Jahren Tageshistorie. Der strengste Test ist ein echter) Tj ET
+BT /F1 10 Tf 50 726 Td (Holdout: Alle Modelle lernen ausschliesslich aus 2021 und 2022 und prognostizieren danach jeden Tag) Tj ET
+BT /F1 10 Tf 50 712 Td (des Jahres 2023. Die Messung erfolgt erst nach der Prognose gegen die tatsaechlichen 2023-Werte.) Tj ET
+BT /F2 13 Tf 50 694 Td (1. Was das Modell am Prognosetag weiss) Tj ET
+BT /F1 10 Tf 50 676 Td (Fuer einen konkreten Tag in 2023 kennt das Modell nicht den Ist-Wert dieses Tages. Es kennt nur) Tj ET
+BT /F1 10 Tf 50 662 Td (Daten bis Ende 2022 und die Kalenderposition des Zieltags: Wochentag, Kalenderwoche, zyklische) Tj ET
+BT /F1 10 Tf 50 648 Td (Jahresposition und Vergangenheitswerte wie Lag 1/7/14/28 sowie Rolling Mean 7 und Rolling Median) Tj ET
+BT /F1 10 Tf 50 634 Td (28. Im Produktmodus kommen Promo_Aktiv und Rabatt_Prozent hinzu.) Tj ET
+BT /F1 10 Tf 50 620 Td (Feiertage sind aktuell noch nicht als echte Feiertagsvariable enthalten. Die Fake-Daten haben zwar) Tj ET
+BT /F1 10 Tf 50 606 Td (Peaks in typischen Oster- und Weihnachtswochen, das Modell erkennt diese heute nur indirekt ueber) Tj ET
+BT /F1 10 Tf 50 592 Td (Kalenderwoche und historische Muster. Fuer echte EDEKA-Daten sollte ein expliziter) Tj ET
+BT /F1 10 Tf 50 578 Td (Feiertagskalender ergaenzt werden: Ostern, Pfingsten, Weihnachten, Silvester, Brueckentage,) Tj ET
+BT /F1 10 Tf 50 564 Td (Bundesland und optional Ferien.) Tj ET
+BT /F2 13 Tf 50 546 Td (2. Datenbasis und Zielvariable) Tj ET
+BT /F1 10 Tf 50 528 Td (Gesamtmodus: 1.095 Tageszeilen mit Datum und Kolies_Ausgang. Produktmodus: 1.095 Tageszeilen je) Tj ET
+BT /F1 10 Tf 50 514 Td (SKU, inklusive Produkt, Kategorie, Kolies_Ausgang, Promo_Aktiv und Rabatt_Prozent. Die Zielvariable) Tj ET
+BT /F1 10 Tf 50 500 Td (ist immer die Anzahl ausgehender Kolies. Fuer Disposition wird daraus spaeter eine Wochenprognose) Tj ET
+BT /F1 10 Tf 50 486 Td (gebildet, indem die Tagesprognosen pro Kalenderwoche addiert werden.) Tj ET
+BT /F2 13 Tf 50 468 Td (3. Eingesetzte Methoden) Tj ET
+BT /F1 10 Tf 60 450 Td (- Lag 7 Tage: Prognose = Ist-Wert desselben Wochentags der Vorwoche. Sehr einfach, aber guter) Tj ET
+BT /F1 10 Tf 60 436 Td (Benchmark.) Tj ET
+BT /F1 10 Tf 60 422 Td (- Median 28 Tage: Robuster Median der letzten 28 Tage. Stabil gegen einzelne Ausreisser.) Tj ET
+BT /F1 10 Tf 60 408 Td (- Exp. Smoothing: Exponentielle Glaettung mit alpha=0.28. Neuere Tage zaehlen staerker als alte.) Tj ET
+BT /F1 10 Tf 60 394 Td (- Saisonal: Median-Trend * Wochentagsfaktor * Kalenderwochenfaktor. Erklaert Grundsaisonalitaet.) Tj ET
+BT /F1 10 Tf 60 380 Td (- Ensemble: Mittelwert aus Saisonal, Lag-7 und Median-28. Reduziert Einzelmodellrisiken.) Tj ET
+BT /F1 10 Tf 60 366 Td (- XGBoost: Gradient Boosting auf Entscheidungsbaeumen mit Kalender-, Lag-, Rolling- und) Tj ET
+BT /F1 10 Tf 60 352 Td (Promo-Features.) Tj ET
+BT /F2 13 Tf 50 334 Td (4. Was Boosting und XGBoost konkret bedeuten) Tj ET
+BT /F1 10 Tf 50 316 Td (Boosting baut viele kleine Entscheidungsbaeume nacheinander. Der erste Baum macht eine grobe) Tj ET
+BT /F1 10 Tf 50 302 Td (Prognose. Der zweite Baum lernt vor allem die Fehler des ersten Baums. Weitere Baeume korrigieren) Tj ET
+BT /F1 10 Tf 50 288 Td (wieder die Restfehler. Am Ende entsteht eine Summe vieler kleiner Korrekturen. XGBoost ist eine) Tj ET
+BT /F1 10 Tf 50 274 Td (performante und regularisierte Umsetzung dieses Prinzips. Regularisierung begrenzt die) Tj ET
+BT /F1 10 Tf 50 260 Td (Komplexitaet, damit das Modell nicht nur die Trainingsdaten auswendig lernt.) Tj ET
+BT /F1 10 Tf 50 246 Td (Im aktuellen Training werden aus 2021 und 2022 Trainingsbeispiele erzeugt. Jedes Beispiel besteht) Tj ET
+BT /F1 10 Tf 50 232 Td (aus Feature-Vektor und Zielwert: Feature-Vektor = Kalender- und Historienmerkmale des Tages,) Tj ET
+BT /F1 10 Tf 50 218 Td (Zielwert = tatsaechliche Kolies dieses Tages. Danach wird XGBoost einmal trainiert und fuer alle) Tj ET
+BT /F1 10 Tf 50 204 Td (365 Tage in 2023 angewendet. Fuer zukuenftige Tage werden benoetigte Lag-Werte rekursiv aus bereits) Tj ET
+BT /F1 10 Tf 50 190 Td (prognostizierten Werten fortgeschrieben.) Tj ET
+BT /F2 13 Tf 50 172 Td (5. Holdout-Ergebnis 2023: Tagesprognose) Tj ET
+BT /F2 9 Tf 50 154 Td (Modell              MAPE      Rot >5%    Tage   P05 Fehler   P95 Fehler   P90 Abs  ) Tj ET
+BT /F1 9 Tf 50 142 Td (-----------------------------------------------------------------------------------) Tj ET
+BT /F1 9 Tf 50 130 Td (XGBoost             4.4%      120        365    -6.8%        11.1%        8.9%     ) Tj ET
+BT /F1 9 Tf 50 118 Td (Lag 7 Tage          10.5%     273        365    -14.9%       24.0%        21.7%    ) Tj ET
+BT /F1 9 Tf 50 106 Td (Ensemble            10.7%     260        365    -25.9%       15.1%        22.4%    ) Tj ET
+BT /F1 9 Tf 50 94 Td (Saisonal            29.1%     333        365    -77.8%       32.1%        61.4%    ) Tj ET
+BT /F1 9 Tf 50 82 Td (Median 28 Tage      18.3%     303        365    -43.7%       18.7%        39.7%    ) Tj ET
+BT /F1 9 Tf 50 70 Td (Exp. Smoothing      16.1%     306        365    -34.4%       24.0%        32.2%    ) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5166 >>
+stream
+BT /F1 10 Tf 50 800 Td (Bestes Gesamtmodell ist XGBoost mit 4.4% MAPE. Bei 365 Testtagen liegen 120 Tage ausserhalb der) Tj ET
+BT /F1 10 Tf 50 786 Td (+/-5%-Toleranz. Das empirische 90%-Fehlerband liegt zwischen -6.8% und 11.1%.) Tj ET
+BT /F2 13 Tf 50 768 Td (6. Holdout-Ergebnis 2023: Produkt SKU-1001) Tj ET
+BT /F2 9 Tf 50 750 Td (Modell              MAPE      Rot >5%    Tage   P05 Fehler   P95 Fehler   P90 Abs  ) Tj ET
+BT /F1 9 Tf 50 738 Td (-----------------------------------------------------------------------------------) Tj ET
+BT /F1 9 Tf 50 726 Td (XGBoost             8.3%      225        365    -15.3%       16.6%        16.2%    ) Tj ET
+BT /F1 9 Tf 50 714 Td (Lag 7 Tage          19.9%     303        365    -9.2%        34.9%        33.4%    ) Tj ET
+BT /F1 9 Tf 50 702 Td (Ensemble            37.3%     334        365    -95.1%       41.3%        82.8%    ) Tj ET
+BT /F1 9 Tf 50 690 Td (Saisonal            124.1%    359        365    -371.7%      66.6%        345.9%   ) Tj ET
+BT /F1 9 Tf 50 678 Td (Median 28 Tage      18.8%     305        365    -48.0%       31.8%        35.9%    ) Tj ET
+BT /F1 9 Tf 50 666 Td (Exp. Smoothing      19.4%     305        365    -33.7%       38.4%        37.9%    ) Tj ET
+BT /F1 10 Tf 50 646 Td (Bestes Produktmodell ist XGBoost mit 8.3% MAPE. Die Fehler sind hoeher als im Gesamtmodus, weil) Tj ET
+BT /F1 10 Tf 50 632 Td (einzelne SKUs volatiler sind als aggregierte Kolies.) Tj ET
+BT /F2 13 Tf 50 614 Td (7. Wochenprognose aus Tagesmodell) Tj ET
+BT /F1 10 Tf 50 596 Td (Fuer die Disposition ist die Wochenmenge oft wichtiger als der einzelne Tag. Deshalb werden die 365) Tj ET
+BT /F1 10 Tf 50 582 Td (Tagesprognosen des Holdout-Jahres nach Kalenderwoche aufsummiert und gegen die tatsaechliche) Tj ET
+BT /F1 10 Tf 50 568 Td (Wochenmenge verglichen. Aggregation reduziert Tagesrauschen und passt besser zu Bestell- und) Tj ET
+BT /F1 10 Tf 50 554 Td (Kapazitaetsplanung.) Tj ET
+BT /F2 9 Tf 50 540 Td (Bereich             Wochen   Wochen-MAPE   Rot >5%    P05       P95       P90 Abs  ) Tj ET
+BT /F1 9 Tf 50 528 Td (-----------------------------------------------------------------------------------) Tj ET
+BT /F1 9 Tf 50 516 Td (Gesamt-Kolies       53       3.1%          11         -7.8%     3.3%      6.3%     ) Tj ET
+BT /F1 9 Tf 50 504 Td (SKU-1001            53       6.7%          33         -13.2%    7.5%      10.9%    ) Tj ET
+BT /F1 10 Tf 50 484 Td (Beispiel Gesamt-Kolies: Wenn eine Woche mit 240.000 Kolies prognostiziert wird, ergibt das) Tj ET
+BT /F1 10 Tf 50 470 Td (empirische 90%-Band aus 2023 ungefaehr 221.352 bis 247.964 Kolies. Das ist keine Garantie, sondern) Tj ET
+BT /F1 10 Tf 50 456 Td (ein aus Vergangenheitsfehlern abgeleiteter Risikokorridor.) Tj ET
+BT /F2 13 Tf 50 438 Td (8. Wie man das mit echten Daten testet) Tj ET
+BT /F1 10 Tf 60 420 Td (1. Echte Excel-Dateien vereinheitlichen: Datum, Kolies_Ausgang, Standort/Kanal und optional) Tj ET
+BT /F1 10 Tf 60 406 Td (SKU/Promo.) Tj ET
+BT /F1 10 Tf 60 392 Td (2. Daten chronologisch trennen: z.B. 2021-2022 Training, 2023 Test. Keine 2023-Werte im Training) Tj ET
+BT /F1 10 Tf 60 378 Td (nutzen.) Tj ET
+BT /F1 10 Tf 60 364 Td (3. Pro Testtag Prognose erzeugen und Ist, Prognose, Fehler%, Kalenderwoche speichern.) Tj ET
+BT /F1 10 Tf 60 350 Td (4. Tages-MAPE, Wochen-MAPE, Bias, rote Tage/Wochen und P05/P50/P95-Fehlerband berechnen.) Tj ET
+BT /F1 10 Tf 60 336 Td (5. Mit einfachen Benchmarks vergleichen. XGBoost ist nur sinnvoll, wenn es Lag-7/Median/Saisonal) Tj ET
+BT /F1 10 Tf 60 322 Td (schlaegt.) Tj ET
+BT /F1 10 Tf 60 308 Td (6. Test regelmaessig wiederholen: neuer Holdout z.B. Train bis 2023, Test 2024.) Tj ET
+BT /F2 13 Tf 50 290 Td (9. Erweiterungen fuer produktive Nutzung) Tj ET
+BT /F1 10 Tf 60 272 Td (- Explizite Feiertagsfeatures: Feiertag, Vorfeiertag, Nachfeiertag, Brueckentag, Bundesland,) Tj ET
+BT /F1 10 Tf 60 258 Td (Ferien.) Tj ET
+BT /F1 10 Tf 60 244 Td (- Wochenziel direkt modellieren: Tagesmodell fuer operative Feinsteuerung, Wochenmodell fuer) Tj ET
+BT /F1 10 Tf 60 230 Td (Disposition.) Tj ET
+BT /F1 10 Tf 60 216 Td (- Standort- und Kanalfeatures: Markt, Lager, Region, Liefertag, Tour, Cut-off-Zeit.) Tj ET
+BT /F1 10 Tf 60 202 Td (- Bestands- und Stock-out-Korrektur: Abverkauf ist nicht immer echte Nachfrage, wenn Ware gefehlt) Tj ET
+BT /F1 10 Tf 60 188 Td (hat.) Tj ET
+BT /F1 10 Tf 60 174 Td (- Promo-Qualitaet: Rabatt, Handzettel, Display, Zweitplatzierung und Vor-/Nachlauf separat) Tj ET
+BT /F1 10 Tf 60 160 Td (erfassen.) Tj ET
+BT /F1 10 Tf 60 146 Td (- Modellmonitoring: MAPE/Bias je Woche, Warnung bei Drift, automatische Nachtrainingszyklen.) Tj ET
+BT /F2 13 Tf 50 128 Td (10. Management-Fazit) Tj ET
+BT /F1 10 Tf 50 110 Td (Der aktuelle Proof of Concept zeigt, dass ein echtes XGBoost-Modell auf Basis von 2021-2022 das) Tj ET
+BT /F1 10 Tf 50 96 Td (Jahr 2023 fuer Gesamt-Kolies mit 4.4% Tages-MAPE prognostiziert. Fuer Wochenplanung ist die) Tj ET
+BT /F1 10 Tf 50 82 Td (aggregierte Wochen-MAPE relevanter und liegt im Gesamtmodus bei 3.1%. Fuer den Vorstand ist) Tj ET
+BT /F1 10 Tf 50 68 Td (entscheidend: Die Methode wird nicht anhand der Zukunft trainiert, sondern auf Vergangenheitsdaten) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 184 >>
+stream
+BT /F1 10 Tf 50 800 Td (getestet. Dadurch entsteht ein belastbarer Nachweis, wie gut die Prognose in einer echten) Tj ET
+BT /F1 10 Tf 50 786 Td (Planungssituation gewesen waere.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000366 00000 n 
+0000005903 00000 n 
+0000006142 00000 n 
+0000011360 00000 n 
+0000011599 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11834
+%%EOF

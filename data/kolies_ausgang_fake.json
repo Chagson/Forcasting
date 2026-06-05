@@ -1,0 +1,4382 @@
+[
+  {
+    "Datum": "2021-01-01",
+    "Kolies_Ausgang": 35620
+  },
+  {
+    "Datum": "2021-01-02",
+    "Kolies_Ausgang": 27147
+  },
+  {
+    "Datum": "2021-01-03",
+    "Kolies_Ausgang": 22344
+  },
+  {
+    "Datum": "2021-01-04",
+    "Kolies_Ausgang": 23816
+  },
+  {
+    "Datum": "2021-01-05",
+    "Kolies_Ausgang": 26049
+  },
+  {
+    "Datum": "2021-01-06",
+    "Kolies_Ausgang": 29738
+  },
+  {
+    "Datum": "2021-01-07",
+    "Kolies_Ausgang": 32343
+  },
+  {
+    "Datum": "2021-01-08",
+    "Kolies_Ausgang": 34470
+  },
+  {
+    "Datum": "2021-01-09",
+    "Kolies_Ausgang": 26395
+  },
+  {
+    "Datum": "2021-01-10",
+    "Kolies_Ausgang": 21198
+  },
+  {
+    "Datum": "2021-01-11",
+    "Kolies_Ausgang": 22984
+  },
+  {
+    "Datum": "2021-01-12",
+    "Kolies_Ausgang": 25582
+  },
+  {
+    "Datum": "2021-01-13",
+    "Kolies_Ausgang": 28499
+  },
+  {
+    "Datum": "2021-01-14",
+    "Kolies_Ausgang": 32347
+  },
+  {
+    "Datum": "2021-01-15",
+    "Kolies_Ausgang": 35527
+  },
+  {
+    "Datum": "2021-01-16",
+    "Kolies_Ausgang": 30341
+  },
+  {
+    "Datum": "2021-01-17",
+    "Kolies_Ausgang": 22311
+  },
+  {
+    "Datum": "2021-01-18",
+    "Kolies_Ausgang": 23203
+  },
+  {
+    "Datum": "2021-01-19",
+    "Kolies_Ausgang": 26079
+  },
+  {
+    "Datum": "2021-01-20",
+    "Kolies_Ausgang": 34163
+  },
+  {
+    "Datum": "2021-01-21",
+    "Kolies_Ausgang": 32166
+  },
+  {
+    "Datum": "2021-01-22",
+    "Kolies_Ausgang": 35601
+  },
+  {
+    "Datum": "2021-01-23",
+    "Kolies_Ausgang": 27541
+  },
+  {
+    "Datum": "2021-01-24",
+    "Kolies_Ausgang": 21426
+  },
+  {
+    "Datum": "2021-01-25",
+    "Kolies_Ausgang": 23785
+  },
+  {
+    "Datum": "2021-01-26",
+    "Kolies_Ausgang": 25888
+  },
+  {
+    "Datum": "2021-01-27",
+    "Kolies_Ausgang": 31023
+  },
+  {
+    "Datum": "2021-01-28",
+    "Kolies_Ausgang": 32700
+  },
+  {
+    "Datum": "2021-01-29",
+    "Kolies_Ausgang": 36081
+  },
+  {
+    "Datum": "2021-01-30",
+    "Kolies_Ausgang": 27333
+  },
+  {
+    "Datum": "2021-01-31",
+    "Kolies_Ausgang": 21481
+  },
+  {
+    "Datum": "2021-02-01",
+    "Kolies_Ausgang": 25547
+  },
+  {
+    "Datum": "2021-02-02",
+    "Kolies_Ausgang": 26142
+  },
+  {
+    "Datum": "2021-02-03",
+    "Kolies_Ausgang": 29769
+  },
+  {
+    "Datum": "2021-02-04",
+    "Kolies_Ausgang": 33718
+  },
+  {
+    "Datum": "2021-02-05",
+    "Kolies_Ausgang": 35174
+  },
+  {
+    "Datum": "2021-02-06",
+    "Kolies_Ausgang": 26982
+  },
+  {
+    "Datum": "2021-02-07",
+    "Kolies_Ausgang": 21229
+  },
+  {
+    "Datum": "2021-02-08",
+    "Kolies_Ausgang": 22390
+  },
+  {
+    "Datum": "2021-02-09",
+    "Kolies_Ausgang": 25996
+  },
+  {
+    "Datum": "2021-02-10",
+    "Kolies_Ausgang": 29876
+  },
+  {
+    "Datum": "2021-02-11",
+    "Kolies_Ausgang": 33219
+  },
+  {
+    "Datum": "2021-02-12",
+    "Kolies_Ausgang": 36038
+  },
+  {
+    "Datum": "2021-02-13",
+    "Kolies_Ausgang": 28651
+  },
+  {
+    "Datum": "2021-02-14",
+    "Kolies_Ausgang": 20992
+  },
+  {
+    "Datum": "2021-02-15",
+    "Kolies_Ausgang": 22684
+  },
+  {
+    "Datum": "2021-02-16",
+    "Kolies_Ausgang": 25912
+  },
+  {
+    "Datum": "2021-02-17",
+    "Kolies_Ausgang": 29670
+  },
+  {
+    "Datum": "2021-02-18",
+    "Kolies_Ausgang": 32385
+  },
+  {
+    "Datum": "2021-02-19",
+    "Kolies_Ausgang": 37620
+  },
+  {
+    "Datum": "2021-02-20",
+    "Kolies_Ausgang": 28208
+  },
+  {
+    "Datum": "2021-02-21",
+    "Kolies_Ausgang": 23214
+  },
+  {
+    "Datum": "2021-02-22",
+    "Kolies_Ausgang": 22430
+  },
+  {
+    "Datum": "2021-02-23",
+    "Kolies_Ausgang": 26187
+  },
+  {
+    "Datum": "2021-02-24",
+    "Kolies_Ausgang": 30667
+  },
+  {
+    "Datum": "2021-02-25",
+    "Kolies_Ausgang": 34659
+  },
+  {
+    "Datum": "2021-02-26",
+    "Kolies_Ausgang": 35236
+  },
+  {
+    "Datum": "2021-02-27",
+    "Kolies_Ausgang": 26880
+  },
+  {
+    "Datum": "2021-02-28",
+    "Kolies_Ausgang": 22041
+  },
+  {
+    "Datum": "2021-03-01",
+    "Kolies_Ausgang": 23426
+  },
+  {
+    "Datum": "2021-03-02",
+    "Kolies_Ausgang": 26863
+  },
+  {
+    "Datum": "2021-03-03",
+    "Kolies_Ausgang": 29537
+  },
+  {
+    "Datum": "2021-03-04",
+    "Kolies_Ausgang": 33211
+  },
+  {
+    "Datum": "2021-03-05",
+    "Kolies_Ausgang": 35327
+  },
+  {
+    "Datum": "2021-03-06",
+    "Kolies_Ausgang": 27330
+  },
+  {
+    "Datum": "2021-03-07",
+    "Kolies_Ausgang": 21878
+  },
+  {
+    "Datum": "2021-03-08",
+    "Kolies_Ausgang": 23601
+  },
+  {
+    "Datum": "2021-03-09",
+    "Kolies_Ausgang": 26218
+  },
+  {
+    "Datum": "2021-03-10",
+    "Kolies_Ausgang": 29885
+  },
+  {
+    "Datum": "2021-03-11",
+    "Kolies_Ausgang": 32781
+  },
+  {
+    "Datum": "2021-03-12",
+    "Kolies_Ausgang": 35498
+  },
+  {
+    "Datum": "2021-03-13",
+    "Kolies_Ausgang": 28389
+  },
+  {
+    "Datum": "2021-03-14",
+    "Kolies_Ausgang": 22785
+  },
+  {
+    "Datum": "2021-03-15",
+    "Kolies_Ausgang": 23093
+  },
+  {
+    "Datum": "2021-03-16",
+    "Kolies_Ausgang": 25840
+  },
+  {
+    "Datum": "2021-03-17",
+    "Kolies_Ausgang": 29128
+  },
+  {
+    "Datum": "2021-03-18",
+    "Kolies_Ausgang": 33114
+  },
+  {
+    "Datum": "2021-03-19",
+    "Kolies_Ausgang": 36056
+  },
+  {
+    "Datum": "2021-03-20",
+    "Kolies_Ausgang": 27252
+  },
+  {
+    "Datum": "2021-03-21",
+    "Kolies_Ausgang": 21993
+  },
+  {
+    "Datum": "2021-03-22",
+    "Kolies_Ausgang": 28636
+  },
+  {
+    "Datum": "2021-03-23",
+    "Kolies_Ausgang": 34090
+  },
+  {
+    "Datum": "2021-03-24",
+    "Kolies_Ausgang": 37063
+  },
+  {
+    "Datum": "2021-03-25",
+    "Kolies_Ausgang": 40971
+  },
+  {
+    "Datum": "2021-03-26",
+    "Kolies_Ausgang": 44747
+  },
+  {
+    "Datum": "2021-03-27",
+    "Kolies_Ausgang": 34031
+  },
+  {
+    "Datum": "2021-03-28",
+    "Kolies_Ausgang": 28211
+  },
+  {
+    "Datum": "2021-03-29",
+    "Kolies_Ausgang": 29046
+  },
+  {
+    "Datum": "2021-03-30",
+    "Kolies_Ausgang": 33517
+  },
+  {
+    "Datum": "2021-03-31",
+    "Kolies_Ausgang": 40500
+  },
+  {
+    "Datum": "2021-04-01",
+    "Kolies_Ausgang": 40735
+  },
+  {
+    "Datum": "2021-04-02",
+    "Kolies_Ausgang": 46057
+  },
+  {
+    "Datum": "2021-04-03",
+    "Kolies_Ausgang": 37391
+  },
+  {
+    "Datum": "2021-04-04",
+    "Kolies_Ausgang": 28278
+  },
+  {
+    "Datum": "2021-04-05",
+    "Kolies_Ausgang": 30520
+  },
+  {
+    "Datum": "2021-04-06",
+    "Kolies_Ausgang": 35504
+  },
+  {
+    "Datum": "2021-04-07",
+    "Kolies_Ausgang": 37559
+  },
+  {
+    "Datum": "2021-04-08",
+    "Kolies_Ausgang": 41038
+  },
+  {
+    "Datum": "2021-04-09",
+    "Kolies_Ausgang": 45593
+  },
+  {
+    "Datum": "2021-04-10",
+    "Kolies_Ausgang": 34941
+  },
+  {
+    "Datum": "2021-04-11",
+    "Kolies_Ausgang": 27679
+  },
+  {
+    "Datum": "2021-04-12",
+    "Kolies_Ausgang": 23989
+  },
+  {
+    "Datum": "2021-04-13",
+    "Kolies_Ausgang": 27533
+  },
+  {
+    "Datum": "2021-04-14",
+    "Kolies_Ausgang": 29921
+  },
+  {
+    "Datum": "2021-04-15",
+    "Kolies_Ausgang": 33959
+  },
+  {
+    "Datum": "2021-04-16",
+    "Kolies_Ausgang": 36745
+  },
+  {
+    "Datum": "2021-04-17",
+    "Kolies_Ausgang": 30547
+  },
+  {
+    "Datum": "2021-04-18",
+    "Kolies_Ausgang": 23261
+  },
+  {
+    "Datum": "2021-04-19",
+    "Kolies_Ausgang": 23835
+  },
+  {
+    "Datum": "2021-04-20",
+    "Kolies_Ausgang": 27454
+  },
+  {
+    "Datum": "2021-04-21",
+    "Kolies_Ausgang": 34631
+  },
+  {
+    "Datum": "2021-04-22",
+    "Kolies_Ausgang": 38426
+  },
+  {
+    "Datum": "2021-04-23",
+    "Kolies_Ausgang": 36937
+  },
+  {
+    "Datum": "2021-04-24",
+    "Kolies_Ausgang": 29221
+  },
+  {
+    "Datum": "2021-04-25",
+    "Kolies_Ausgang": 23235
+  },
+  {
+    "Datum": "2021-04-26",
+    "Kolies_Ausgang": 29365
+  },
+  {
+    "Datum": "2021-04-27",
+    "Kolies_Ausgang": 28405
+  },
+  {
+    "Datum": "2021-04-28",
+    "Kolies_Ausgang": 30525
+  },
+  {
+    "Datum": "2021-04-29",
+    "Kolies_Ausgang": 36044
+  },
+  {
+    "Datum": "2021-04-30",
+    "Kolies_Ausgang": 37742
+  },
+  {
+    "Datum": "2021-05-01",
+    "Kolies_Ausgang": 29019
+  },
+  {
+    "Datum": "2021-05-02",
+    "Kolies_Ausgang": 23123
+  },
+  {
+    "Datum": "2021-05-03",
+    "Kolies_Ausgang": 26270
+  },
+  {
+    "Datum": "2021-05-04",
+    "Kolies_Ausgang": 27599
+  },
+  {
+    "Datum": "2021-05-05",
+    "Kolies_Ausgang": 30435
+  },
+  {
+    "Datum": "2021-05-06",
+    "Kolies_Ausgang": 34723
+  },
+  {
+    "Datum": "2021-05-07",
+    "Kolies_Ausgang": 37706
+  },
+  {
+    "Datum": "2021-05-08",
+    "Kolies_Ausgang": 29411
+  },
+  {
+    "Datum": "2021-05-09",
+    "Kolies_Ausgang": 23237
+  },
+  {
+    "Datum": "2021-05-10",
+    "Kolies_Ausgang": 26632
+  },
+  {
+    "Datum": "2021-05-11",
+    "Kolies_Ausgang": 28396
+  },
+  {
+    "Datum": "2021-05-12",
+    "Kolies_Ausgang": 31381
+  },
+  {
+    "Datum": "2021-05-13",
+    "Kolies_Ausgang": 34899
+  },
+  {
+    "Datum": "2021-05-14",
+    "Kolies_Ausgang": 39671
+  },
+  {
+    "Datum": "2021-05-15",
+    "Kolies_Ausgang": 29975
+  },
+  {
+    "Datum": "2021-05-16",
+    "Kolies_Ausgang": 23437
+  },
+  {
+    "Datum": "2021-05-17",
+    "Kolies_Ausgang": 26797
+  },
+  {
+    "Datum": "2021-05-18",
+    "Kolies_Ausgang": 28023
+  },
+  {
+    "Datum": "2021-05-19",
+    "Kolies_Ausgang": 34340
+  },
+  {
+    "Datum": "2021-05-20",
+    "Kolies_Ausgang": 34636
+  },
+  {
+    "Datum": "2021-05-21",
+    "Kolies_Ausgang": 39423
+  },
+  {
+    "Datum": "2021-05-22",
+    "Kolies_Ausgang": 28661
+  },
+  {
+    "Datum": "2021-05-23",
+    "Kolies_Ausgang": 23195
+  },
+  {
+    "Datum": "2021-05-24",
+    "Kolies_Ausgang": 24845
+  },
+  {
+    "Datum": "2021-05-25",
+    "Kolies_Ausgang": 28381
+  },
+  {
+    "Datum": "2021-05-26",
+    "Kolies_Ausgang": 32201
+  },
+  {
+    "Datum": "2021-05-27",
+    "Kolies_Ausgang": 35301
+  },
+  {
+    "Datum": "2021-05-28",
+    "Kolies_Ausgang": 38772
+  },
+  {
+    "Datum": "2021-05-29",
+    "Kolies_Ausgang": 29275
+  },
+  {
+    "Datum": "2021-05-30",
+    "Kolies_Ausgang": 23292
+  },
+  {
+    "Datum": "2021-05-31",
+    "Kolies_Ausgang": 26881
+  },
+  {
+    "Datum": "2021-06-01",
+    "Kolies_Ausgang": 28846
+  },
+  {
+    "Datum": "2021-06-02",
+    "Kolies_Ausgang": 31106
+  },
+  {
+    "Datum": "2021-06-03",
+    "Kolies_Ausgang": 38525
+  },
+  {
+    "Datum": "2021-06-04",
+    "Kolies_Ausgang": 40409
+  },
+  {
+    "Datum": "2021-06-05",
+    "Kolies_Ausgang": 29729
+  },
+  {
+    "Datum": "2021-06-06",
+    "Kolies_Ausgang": 23278
+  },
+  {
+    "Datum": "2021-06-07",
+    "Kolies_Ausgang": 27605
+  },
+  {
+    "Datum": "2021-06-08",
+    "Kolies_Ausgang": 27903
+  },
+  {
+    "Datum": "2021-06-09",
+    "Kolies_Ausgang": 33483
+  },
+  {
+    "Datum": "2021-06-10",
+    "Kolies_Ausgang": 36142
+  },
+  {
+    "Datum": "2021-06-11",
+    "Kolies_Ausgang": 42570
+  },
+  {
+    "Datum": "2021-06-12",
+    "Kolies_Ausgang": 31010
+  },
+  {
+    "Datum": "2021-06-13",
+    "Kolies_Ausgang": 24435
+  },
+  {
+    "Datum": "2021-06-14",
+    "Kolies_Ausgang": 25482
+  },
+  {
+    "Datum": "2021-06-15",
+    "Kolies_Ausgang": 28704
+  },
+  {
+    "Datum": "2021-06-16",
+    "Kolies_Ausgang": 34483
+  },
+  {
+    "Datum": "2021-06-17",
+    "Kolies_Ausgang": 40920
+  },
+  {
+    "Datum": "2021-06-18",
+    "Kolies_Ausgang": 41384
+  },
+  {
+    "Datum": "2021-06-19",
+    "Kolies_Ausgang": 30848
+  },
+  {
+    "Datum": "2021-06-20",
+    "Kolies_Ausgang": 23803
+  },
+  {
+    "Datum": "2021-06-21",
+    "Kolies_Ausgang": 26198
+  },
+  {
+    "Datum": "2021-06-22",
+    "Kolies_Ausgang": 29319
+  },
+  {
+    "Datum": "2021-06-23",
+    "Kolies_Ausgang": 32693
+  },
+  {
+    "Datum": "2021-06-24",
+    "Kolies_Ausgang": 35662
+  },
+  {
+    "Datum": "2021-06-25",
+    "Kolies_Ausgang": 40429
+  },
+  {
+    "Datum": "2021-06-26",
+    "Kolies_Ausgang": 33321
+  },
+  {
+    "Datum": "2021-06-27",
+    "Kolies_Ausgang": 24009
+  },
+  {
+    "Datum": "2021-06-28",
+    "Kolies_Ausgang": 25314
+  },
+  {
+    "Datum": "2021-06-29",
+    "Kolies_Ausgang": 29680
+  },
+  {
+    "Datum": "2021-06-30",
+    "Kolies_Ausgang": 33601
+  },
+  {
+    "Datum": "2021-07-01",
+    "Kolies_Ausgang": 36214
+  },
+  {
+    "Datum": "2021-07-02",
+    "Kolies_Ausgang": 38892
+  },
+  {
+    "Datum": "2021-07-03",
+    "Kolies_Ausgang": 29951
+  },
+  {
+    "Datum": "2021-07-04",
+    "Kolies_Ausgang": 24381
+  },
+  {
+    "Datum": "2021-07-05",
+    "Kolies_Ausgang": 25607
+  },
+  {
+    "Datum": "2021-07-06",
+    "Kolies_Ausgang": 28452
+  },
+  {
+    "Datum": "2021-07-07",
+    "Kolies_Ausgang": 32843
+  },
+  {
+    "Datum": "2021-07-08",
+    "Kolies_Ausgang": 41040
+  },
+  {
+    "Datum": "2021-07-09",
+    "Kolies_Ausgang": 40946
+  },
+  {
+    "Datum": "2021-07-10",
+    "Kolies_Ausgang": 31158
+  },
+  {
+    "Datum": "2021-07-11",
+    "Kolies_Ausgang": 26068
+  },
+  {
+    "Datum": "2021-07-12",
+    "Kolies_Ausgang": 28431
+  },
+  {
+    "Datum": "2021-07-13",
+    "Kolies_Ausgang": 29065
+  },
+  {
+    "Datum": "2021-07-14",
+    "Kolies_Ausgang": 34086
+  },
+  {
+    "Datum": "2021-07-15",
+    "Kolies_Ausgang": 37066
+  },
+  {
+    "Datum": "2021-07-16",
+    "Kolies_Ausgang": 39717
+  },
+  {
+    "Datum": "2021-07-17",
+    "Kolies_Ausgang": 31514
+  },
+  {
+    "Datum": "2021-07-18",
+    "Kolies_Ausgang": 23956
+  },
+  {
+    "Datum": "2021-07-19",
+    "Kolies_Ausgang": 25640
+  },
+  {
+    "Datum": "2021-07-20",
+    "Kolies_Ausgang": 28522
+  },
+  {
+    "Datum": "2021-07-21",
+    "Kolies_Ausgang": 33634
+  },
+  {
+    "Datum": "2021-07-22",
+    "Kolies_Ausgang": 36307
+  },
+  {
+    "Datum": "2021-07-23",
+    "Kolies_Ausgang": 40333
+  },
+  {
+    "Datum": "2021-07-24",
+    "Kolies_Ausgang": 30439
+  },
+  {
+    "Datum": "2021-07-25",
+    "Kolies_Ausgang": 23913
+  },
+  {
+    "Datum": "2021-07-26",
+    "Kolies_Ausgang": 25845
+  },
+  {
+    "Datum": "2021-07-27",
+    "Kolies_Ausgang": 29153
+  },
+  {
+    "Datum": "2021-07-28",
+    "Kolies_Ausgang": 32672
+  },
+  {
+    "Datum": "2021-07-29",
+    "Kolies_Ausgang": 37433
+  },
+  {
+    "Datum": "2021-07-30",
+    "Kolies_Ausgang": 39515
+  },
+  {
+    "Datum": "2021-07-31",
+    "Kolies_Ausgang": 30838
+  },
+  {
+    "Datum": "2021-08-01",
+    "Kolies_Ausgang": 24802
+  },
+  {
+    "Datum": "2021-08-02",
+    "Kolies_Ausgang": 24883
+  },
+  {
+    "Datum": "2021-08-03",
+    "Kolies_Ausgang": 29132
+  },
+  {
+    "Datum": "2021-08-04",
+    "Kolies_Ausgang": 32737
+  },
+  {
+    "Datum": "2021-08-05",
+    "Kolies_Ausgang": 37185
+  },
+  {
+    "Datum": "2021-08-06",
+    "Kolies_Ausgang": 42832
+  },
+  {
+    "Datum": "2021-08-07",
+    "Kolies_Ausgang": 30623
+  },
+  {
+    "Datum": "2021-08-08",
+    "Kolies_Ausgang": 24840
+  },
+  {
+    "Datum": "2021-08-09",
+    "Kolies_Ausgang": 27842
+  },
+  {
+    "Datum": "2021-08-10",
+    "Kolies_Ausgang": 29007
+  },
+  {
+    "Datum": "2021-08-11",
+    "Kolies_Ausgang": 33352
+  },
+  {
+    "Datum": "2021-08-12",
+    "Kolies_Ausgang": 37803
+  },
+  {
+    "Datum": "2021-08-13",
+    "Kolies_Ausgang": 39963
+  },
+  {
+    "Datum": "2021-08-14",
+    "Kolies_Ausgang": 31117
+  },
+  {
+    "Datum": "2021-08-15",
+    "Kolies_Ausgang": 24890
+  },
+  {
+    "Datum": "2021-08-16",
+    "Kolies_Ausgang": 27079
+  },
+  {
+    "Datum": "2021-08-17",
+    "Kolies_Ausgang": 29141
+  },
+  {
+    "Datum": "2021-08-18",
+    "Kolies_Ausgang": 34095
+  },
+  {
+    "Datum": "2021-08-19",
+    "Kolies_Ausgang": 36878
+  },
+  {
+    "Datum": "2021-08-20",
+    "Kolies_Ausgang": 39148
+  },
+  {
+    "Datum": "2021-08-21",
+    "Kolies_Ausgang": 30495
+  },
+  {
+    "Datum": "2021-08-22",
+    "Kolies_Ausgang": 24461
+  },
+  {
+    "Datum": "2021-08-23",
+    "Kolies_Ausgang": 25553
+  },
+  {
+    "Datum": "2021-08-24",
+    "Kolies_Ausgang": 29575
+  },
+  {
+    "Datum": "2021-08-25",
+    "Kolies_Ausgang": 32527
+  },
+  {
+    "Datum": "2021-08-26",
+    "Kolies_Ausgang": 36125
+  },
+  {
+    "Datum": "2021-08-27",
+    "Kolies_Ausgang": 40816
+  },
+  {
+    "Datum": "2021-08-28",
+    "Kolies_Ausgang": 30320
+  },
+  {
+    "Datum": "2021-08-29",
+    "Kolies_Ausgang": 24140
+  },
+  {
+    "Datum": "2021-08-30",
+    "Kolies_Ausgang": 25834
+  },
+  {
+    "Datum": "2021-08-31",
+    "Kolies_Ausgang": 28447
+  },
+  {
+    "Datum": "2021-09-01",
+    "Kolies_Ausgang": 35310
+  },
+  {
+    "Datum": "2021-09-02",
+    "Kolies_Ausgang": 37047
+  },
+  {
+    "Datum": "2021-09-03",
+    "Kolies_Ausgang": 40519
+  },
+  {
+    "Datum": "2021-09-04",
+    "Kolies_Ausgang": 30052
+  },
+  {
+    "Datum": "2021-09-05",
+    "Kolies_Ausgang": 24084
+  },
+  {
+    "Datum": "2021-09-06",
+    "Kolies_Ausgang": 27592
+  },
+  {
+    "Datum": "2021-09-07",
+    "Kolies_Ausgang": 28800
+  },
+  {
+    "Datum": "2021-09-08",
+    "Kolies_Ausgang": 33879
+  },
+  {
+    "Datum": "2021-09-09",
+    "Kolies_Ausgang": 36148
+  },
+  {
+    "Datum": "2021-09-10",
+    "Kolies_Ausgang": 39964
+  },
+  {
+    "Datum": "2021-09-11",
+    "Kolies_Ausgang": 29917
+  },
+  {
+    "Datum": "2021-09-12",
+    "Kolies_Ausgang": 23760
+  },
+  {
+    "Datum": "2021-09-13",
+    "Kolies_Ausgang": 25275
+  },
+  {
+    "Datum": "2021-09-14",
+    "Kolies_Ausgang": 29098
+  },
+  {
+    "Datum": "2021-09-15",
+    "Kolies_Ausgang": 32278
+  },
+  {
+    "Datum": "2021-09-16",
+    "Kolies_Ausgang": 35948
+  },
+  {
+    "Datum": "2021-09-17",
+    "Kolies_Ausgang": 39118
+  },
+  {
+    "Datum": "2021-09-18",
+    "Kolies_Ausgang": 33113
+  },
+  {
+    "Datum": "2021-09-19",
+    "Kolies_Ausgang": 27365
+  },
+  {
+    "Datum": "2021-09-20",
+    "Kolies_Ausgang": 24994
+  },
+  {
+    "Datum": "2021-09-21",
+    "Kolies_Ausgang": 29152
+  },
+  {
+    "Datum": "2021-09-22",
+    "Kolies_Ausgang": 32436
+  },
+  {
+    "Datum": "2021-09-23",
+    "Kolies_Ausgang": 41029
+  },
+  {
+    "Datum": "2021-09-24",
+    "Kolies_Ausgang": 38722
+  },
+  {
+    "Datum": "2021-09-25",
+    "Kolies_Ausgang": 32718
+  },
+  {
+    "Datum": "2021-09-26",
+    "Kolies_Ausgang": 23627
+  },
+  {
+    "Datum": "2021-09-27",
+    "Kolies_Ausgang": 25133
+  },
+  {
+    "Datum": "2021-09-28",
+    "Kolies_Ausgang": 27644
+  },
+  {
+    "Datum": "2021-09-29",
+    "Kolies_Ausgang": 33023
+  },
+  {
+    "Datum": "2021-09-30",
+    "Kolies_Ausgang": 34941
+  },
+  {
+    "Datum": "2021-10-01",
+    "Kolies_Ausgang": 38355
+  },
+  {
+    "Datum": "2021-10-02",
+    "Kolies_Ausgang": 29733
+  },
+  {
+    "Datum": "2021-10-03",
+    "Kolies_Ausgang": 25235
+  },
+  {
+    "Datum": "2021-10-04",
+    "Kolies_Ausgang": 24892
+  },
+  {
+    "Datum": "2021-10-05",
+    "Kolies_Ausgang": 29085
+  },
+  {
+    "Datum": "2021-10-06",
+    "Kolies_Ausgang": 32108
+  },
+  {
+    "Datum": "2021-10-07",
+    "Kolies_Ausgang": 34724
+  },
+  {
+    "Datum": "2021-10-08",
+    "Kolies_Ausgang": 38425
+  },
+  {
+    "Datum": "2021-10-09",
+    "Kolies_Ausgang": 29563
+  },
+  {
+    "Datum": "2021-10-10",
+    "Kolies_Ausgang": 23240
+  },
+  {
+    "Datum": "2021-10-11",
+    "Kolies_Ausgang": 24454
+  },
+  {
+    "Datum": "2021-10-12",
+    "Kolies_Ausgang": 27674
+  },
+  {
+    "Datum": "2021-10-13",
+    "Kolies_Ausgang": 31892
+  },
+  {
+    "Datum": "2021-10-14",
+    "Kolies_Ausgang": 36716
+  },
+  {
+    "Datum": "2021-10-15",
+    "Kolies_Ausgang": 39265
+  },
+  {
+    "Datum": "2021-10-16",
+    "Kolies_Ausgang": 29887
+  },
+  {
+    "Datum": "2021-10-17",
+    "Kolies_Ausgang": 23415
+  },
+  {
+    "Datum": "2021-10-18",
+    "Kolies_Ausgang": 24270
+  },
+  {
+    "Datum": "2021-10-19",
+    "Kolies_Ausgang": 28355
+  },
+  {
+    "Datum": "2021-10-20",
+    "Kolies_Ausgang": 33405
+  },
+  {
+    "Datum": "2021-10-21",
+    "Kolies_Ausgang": 37582
+  },
+  {
+    "Datum": "2021-10-22",
+    "Kolies_Ausgang": 38591
+  },
+  {
+    "Datum": "2021-10-23",
+    "Kolies_Ausgang": 30362
+  },
+  {
+    "Datum": "2021-10-24",
+    "Kolies_Ausgang": 23021
+  },
+  {
+    "Datum": "2021-10-25",
+    "Kolies_Ausgang": 24499
+  },
+  {
+    "Datum": "2021-10-26",
+    "Kolies_Ausgang": 29562
+  },
+  {
+    "Datum": "2021-10-27",
+    "Kolies_Ausgang": 34067
+  },
+  {
+    "Datum": "2021-10-28",
+    "Kolies_Ausgang": 34388
+  },
+  {
+    "Datum": "2021-10-29",
+    "Kolies_Ausgang": 38469
+  },
+  {
+    "Datum": "2021-10-30",
+    "Kolies_Ausgang": 28443
+  },
+  {
+    "Datum": "2021-10-31",
+    "Kolies_Ausgang": 22400
+  },
+  {
+    "Datum": "2021-11-01",
+    "Kolies_Ausgang": 26637
+  },
+  {
+    "Datum": "2021-11-02",
+    "Kolies_Ausgang": 27875
+  },
+  {
+    "Datum": "2021-11-03",
+    "Kolies_Ausgang": 31409
+  },
+  {
+    "Datum": "2021-11-04",
+    "Kolies_Ausgang": 34828
+  },
+  {
+    "Datum": "2021-11-05",
+    "Kolies_Ausgang": 37700
+  },
+  {
+    "Datum": "2021-11-06",
+    "Kolies_Ausgang": 28246
+  },
+  {
+    "Datum": "2021-11-07",
+    "Kolies_Ausgang": 23361
+  },
+  {
+    "Datum": "2021-11-08",
+    "Kolies_Ausgang": 24808
+  },
+  {
+    "Datum": "2021-11-09",
+    "Kolies_Ausgang": 27069
+  },
+  {
+    "Datum": "2021-11-10",
+    "Kolies_Ausgang": 31405
+  },
+  {
+    "Datum": "2021-11-11",
+    "Kolies_Ausgang": 33641
+  },
+  {
+    "Datum": "2021-11-12",
+    "Kolies_Ausgang": 39580
+  },
+  {
+    "Datum": "2021-11-13",
+    "Kolies_Ausgang": 28196
+  },
+  {
+    "Datum": "2021-11-14",
+    "Kolies_Ausgang": 22159
+  },
+  {
+    "Datum": "2021-11-15",
+    "Kolies_Ausgang": 24728
+  },
+  {
+    "Datum": "2021-11-16",
+    "Kolies_Ausgang": 26919
+  },
+  {
+    "Datum": "2021-11-17",
+    "Kolies_Ausgang": 30851
+  },
+  {
+    "Datum": "2021-11-18",
+    "Kolies_Ausgang": 34507
+  },
+  {
+    "Datum": "2021-11-19",
+    "Kolies_Ausgang": 37456
+  },
+  {
+    "Datum": "2021-11-20",
+    "Kolies_Ausgang": 28411
+  },
+  {
+    "Datum": "2021-11-21",
+    "Kolies_Ausgang": 22671
+  },
+  {
+    "Datum": "2021-11-22",
+    "Kolies_Ausgang": 24343
+  },
+  {
+    "Datum": "2021-11-23",
+    "Kolies_Ausgang": 26040
+  },
+  {
+    "Datum": "2021-11-24",
+    "Kolies_Ausgang": 30542
+  },
+  {
+    "Datum": "2021-11-25",
+    "Kolies_Ausgang": 32946
+  },
+  {
+    "Datum": "2021-11-26",
+    "Kolies_Ausgang": 36387
+  },
+  {
+    "Datum": "2021-11-27",
+    "Kolies_Ausgang": 29777
+  },
+  {
+    "Datum": "2021-11-28",
+    "Kolies_Ausgang": 22199
+  },
+  {
+    "Datum": "2021-11-29",
+    "Kolies_Ausgang": 23430
+  },
+  {
+    "Datum": "2021-11-30",
+    "Kolies_Ausgang": 25749
+  },
+  {
+    "Datum": "2021-12-01",
+    "Kolies_Ausgang": 31650
+  },
+  {
+    "Datum": "2021-12-02",
+    "Kolies_Ausgang": 34523
+  },
+  {
+    "Datum": "2021-12-03",
+    "Kolies_Ausgang": 38885
+  },
+  {
+    "Datum": "2021-12-04",
+    "Kolies_Ausgang": 27530
+  },
+  {
+    "Datum": "2021-12-05",
+    "Kolies_Ausgang": 22576
+  },
+  {
+    "Datum": "2021-12-06",
+    "Kolies_Ausgang": 28908
+  },
+  {
+    "Datum": "2021-12-07",
+    "Kolies_Ausgang": 33531
+  },
+  {
+    "Datum": "2021-12-08",
+    "Kolies_Ausgang": 37647
+  },
+  {
+    "Datum": "2021-12-09",
+    "Kolies_Ausgang": 43281
+  },
+  {
+    "Datum": "2021-12-10",
+    "Kolies_Ausgang": 46024
+  },
+  {
+    "Datum": "2021-12-11",
+    "Kolies_Ausgang": 38440
+  },
+  {
+    "Datum": "2021-12-12",
+    "Kolies_Ausgang": 27838
+  },
+  {
+    "Datum": "2021-12-13",
+    "Kolies_Ausgang": 29030
+  },
+  {
+    "Datum": "2021-12-14",
+    "Kolies_Ausgang": 32441
+  },
+  {
+    "Datum": "2021-12-15",
+    "Kolies_Ausgang": 42198
+  },
+  {
+    "Datum": "2021-12-16",
+    "Kolies_Ausgang": 48456
+  },
+  {
+    "Datum": "2021-12-17",
+    "Kolies_Ausgang": 45128
+  },
+  {
+    "Datum": "2021-12-18",
+    "Kolies_Ausgang": 34907
+  },
+  {
+    "Datum": "2021-12-19",
+    "Kolies_Ausgang": 29378
+  },
+  {
+    "Datum": "2021-12-20",
+    "Kolies_Ausgang": 28713
+  },
+  {
+    "Datum": "2021-12-21",
+    "Kolies_Ausgang": 33784
+  },
+  {
+    "Datum": "2021-12-22",
+    "Kolies_Ausgang": 37325
+  },
+  {
+    "Datum": "2021-12-23",
+    "Kolies_Ausgang": 40445
+  },
+  {
+    "Datum": "2021-12-24",
+    "Kolies_Ausgang": 44947
+  },
+  {
+    "Datum": "2021-12-25",
+    "Kolies_Ausgang": 34605
+  },
+  {
+    "Datum": "2021-12-26",
+    "Kolies_Ausgang": 27609
+  },
+  {
+    "Datum": "2021-12-27",
+    "Kolies_Ausgang": 24876
+  },
+  {
+    "Datum": "2021-12-28",
+    "Kolies_Ausgang": 26270
+  },
+  {
+    "Datum": "2021-12-29",
+    "Kolies_Ausgang": 31964
+  },
+  {
+    "Datum": "2021-12-30",
+    "Kolies_Ausgang": 33876
+  },
+  {
+    "Datum": "2021-12-31",
+    "Kolies_Ausgang": 35771
+  },
+  {
+    "Datum": "2022-01-01",
+    "Kolies_Ausgang": 27753
+  },
+  {
+    "Datum": "2022-01-02",
+    "Kolies_Ausgang": 22936
+  },
+  {
+    "Datum": "2022-01-03",
+    "Kolies_Ausgang": 22857
+  },
+  {
+    "Datum": "2022-01-04",
+    "Kolies_Ausgang": 25952
+  },
+  {
+    "Datum": "2022-01-05",
+    "Kolies_Ausgang": 29815
+  },
+  {
+    "Datum": "2022-01-06",
+    "Kolies_Ausgang": 32913
+  },
+  {
+    "Datum": "2022-01-07",
+    "Kolies_Ausgang": 38595
+  },
+  {
+    "Datum": "2022-01-08",
+    "Kolies_Ausgang": 28716
+  },
+  {
+    "Datum": "2022-01-09",
+    "Kolies_Ausgang": 22571
+  },
+  {
+    "Datum": "2022-01-10",
+    "Kolies_Ausgang": 23702
+  },
+  {
+    "Datum": "2022-01-11",
+    "Kolies_Ausgang": 25981
+  },
+  {
+    "Datum": "2022-01-12",
+    "Kolies_Ausgang": 29979
+  },
+  {
+    "Datum": "2022-01-13",
+    "Kolies_Ausgang": 33637
+  },
+  {
+    "Datum": "2022-01-14",
+    "Kolies_Ausgang": 36056
+  },
+  {
+    "Datum": "2022-01-15",
+    "Kolies_Ausgang": 28956
+  },
+  {
+    "Datum": "2022-01-16",
+    "Kolies_Ausgang": 22087
+  },
+  {
+    "Datum": "2022-01-17",
+    "Kolies_Ausgang": 22612
+  },
+  {
+    "Datum": "2022-01-18",
+    "Kolies_Ausgang": 26280
+  },
+  {
+    "Datum": "2022-01-19",
+    "Kolies_Ausgang": 29528
+  },
+  {
+    "Datum": "2022-01-20",
+    "Kolies_Ausgang": 32710
+  },
+  {
+    "Datum": "2022-01-21",
+    "Kolies_Ausgang": 37344
+  },
+  {
+    "Datum": "2022-01-22",
+    "Kolies_Ausgang": 28005
+  },
+  {
+    "Datum": "2022-01-23",
+    "Kolies_Ausgang": 21559
+  },
+  {
+    "Datum": "2022-01-24",
+    "Kolies_Ausgang": 23757
+  },
+  {
+    "Datum": "2022-01-25",
+    "Kolies_Ausgang": 26639
+  },
+  {
+    "Datum": "2022-01-26",
+    "Kolies_Ausgang": 32183
+  },
+  {
+    "Datum": "2022-01-27",
+    "Kolies_Ausgang": 35769
+  },
+  {
+    "Datum": "2022-01-28",
+    "Kolies_Ausgang": 36322
+  },
+  {
+    "Datum": "2022-01-29",
+    "Kolies_Ausgang": 27144
+  },
+  {
+    "Datum": "2022-01-30",
+    "Kolies_Ausgang": 21903
+  },
+  {
+    "Datum": "2022-01-31",
+    "Kolies_Ausgang": 23035
+  },
+  {
+    "Datum": "2022-02-01",
+    "Kolies_Ausgang": 26596
+  },
+  {
+    "Datum": "2022-02-02",
+    "Kolies_Ausgang": 29601
+  },
+  {
+    "Datum": "2022-02-03",
+    "Kolies_Ausgang": 33350
+  },
+  {
+    "Datum": "2022-02-04",
+    "Kolies_Ausgang": 39328
+  },
+  {
+    "Datum": "2022-02-05",
+    "Kolies_Ausgang": 29717
+  },
+  {
+    "Datum": "2022-02-06",
+    "Kolies_Ausgang": 22440
+  },
+  {
+    "Datum": "2022-02-07",
+    "Kolies_Ausgang": 23402
+  },
+  {
+    "Datum": "2022-02-08",
+    "Kolies_Ausgang": 26736
+  },
+  {
+    "Datum": "2022-02-09",
+    "Kolies_Ausgang": 31642
+  },
+  {
+    "Datum": "2022-02-10",
+    "Kolies_Ausgang": 32696
+  },
+  {
+    "Datum": "2022-02-11",
+    "Kolies_Ausgang": 38728
+  },
+  {
+    "Datum": "2022-02-12",
+    "Kolies_Ausgang": 27509
+  },
+  {
+    "Datum": "2022-02-13",
+    "Kolies_Ausgang": 22538
+  },
+  {
+    "Datum": "2022-02-14",
+    "Kolies_Ausgang": 23554
+  },
+  {
+    "Datum": "2022-02-15",
+    "Kolies_Ausgang": 26156
+  },
+  {
+    "Datum": "2022-02-16",
+    "Kolies_Ausgang": 31922
+  },
+  {
+    "Datum": "2022-02-17",
+    "Kolies_Ausgang": 33009
+  },
+  {
+    "Datum": "2022-02-18",
+    "Kolies_Ausgang": 36985
+  },
+  {
+    "Datum": "2022-02-19",
+    "Kolies_Ausgang": 27737
+  },
+  {
+    "Datum": "2022-02-20",
+    "Kolies_Ausgang": 22631
+  },
+  {
+    "Datum": "2022-02-21",
+    "Kolies_Ausgang": 23154
+  },
+  {
+    "Datum": "2022-02-22",
+    "Kolies_Ausgang": 27366
+  },
+  {
+    "Datum": "2022-02-23",
+    "Kolies_Ausgang": 30476
+  },
+  {
+    "Datum": "2022-02-24",
+    "Kolies_Ausgang": 32647
+  },
+  {
+    "Datum": "2022-02-25",
+    "Kolies_Ausgang": 37209
+  },
+  {
+    "Datum": "2022-02-26",
+    "Kolies_Ausgang": 29515
+  },
+  {
+    "Datum": "2022-02-27",
+    "Kolies_Ausgang": 22277
+  },
+  {
+    "Datum": "2022-02-28",
+    "Kolies_Ausgang": 24319
+  },
+  {
+    "Datum": "2022-03-01",
+    "Kolies_Ausgang": 26492
+  },
+  {
+    "Datum": "2022-03-02",
+    "Kolies_Ausgang": 31474
+  },
+  {
+    "Datum": "2022-03-03",
+    "Kolies_Ausgang": 32388
+  },
+  {
+    "Datum": "2022-03-04",
+    "Kolies_Ausgang": 37374
+  },
+  {
+    "Datum": "2022-03-05",
+    "Kolies_Ausgang": 28185
+  },
+  {
+    "Datum": "2022-03-06",
+    "Kolies_Ausgang": 22975
+  },
+  {
+    "Datum": "2022-03-07",
+    "Kolies_Ausgang": 24117
+  },
+  {
+    "Datum": "2022-03-08",
+    "Kolies_Ausgang": 26865
+  },
+  {
+    "Datum": "2022-03-09",
+    "Kolies_Ausgang": 30686
+  },
+  {
+    "Datum": "2022-03-10",
+    "Kolies_Ausgang": 36142
+  },
+  {
+    "Datum": "2022-03-11",
+    "Kolies_Ausgang": 36474
+  },
+  {
+    "Datum": "2022-03-12",
+    "Kolies_Ausgang": 27953
+  },
+  {
+    "Datum": "2022-03-13",
+    "Kolies_Ausgang": 22433
+  },
+  {
+    "Datum": "2022-03-14",
+    "Kolies_Ausgang": 25301
+  },
+  {
+    "Datum": "2022-03-15",
+    "Kolies_Ausgang": 26344
+  },
+  {
+    "Datum": "2022-03-16",
+    "Kolies_Ausgang": 30931
+  },
+  {
+    "Datum": "2022-03-17",
+    "Kolies_Ausgang": 33659
+  },
+  {
+    "Datum": "2022-03-18",
+    "Kolies_Ausgang": 38011
+  },
+  {
+    "Datum": "2022-03-19",
+    "Kolies_Ausgang": 27624
+  },
+  {
+    "Datum": "2022-03-20",
+    "Kolies_Ausgang": 22918
+  },
+  {
+    "Datum": "2022-03-21",
+    "Kolies_Ausgang": 30842
+  },
+  {
+    "Datum": "2022-03-22",
+    "Kolies_Ausgang": 33647
+  },
+  {
+    "Datum": "2022-03-23",
+    "Kolies_Ausgang": 41147
+  },
+  {
+    "Datum": "2022-03-24",
+    "Kolies_Ausgang": 45797
+  },
+  {
+    "Datum": "2022-03-25",
+    "Kolies_Ausgang": 47832
+  },
+  {
+    "Datum": "2022-03-26",
+    "Kolies_Ausgang": 35357
+  },
+  {
+    "Datum": "2022-03-27",
+    "Kolies_Ausgang": 28601
+  },
+  {
+    "Datum": "2022-03-28",
+    "Kolies_Ausgang": 30089
+  },
+  {
+    "Datum": "2022-03-29",
+    "Kolies_Ausgang": 34636
+  },
+  {
+    "Datum": "2022-03-30",
+    "Kolies_Ausgang": 40607
+  },
+  {
+    "Datum": "2022-03-31",
+    "Kolies_Ausgang": 43906
+  },
+  {
+    "Datum": "2022-04-01",
+    "Kolies_Ausgang": 46238
+  },
+  {
+    "Datum": "2022-04-02",
+    "Kolies_Ausgang": 35470
+  },
+  {
+    "Datum": "2022-04-03",
+    "Kolies_Ausgang": 28609
+  },
+  {
+    "Datum": "2022-04-04",
+    "Kolies_Ausgang": 29707
+  },
+  {
+    "Datum": "2022-04-05",
+    "Kolies_Ausgang": 36940
+  },
+  {
+    "Datum": "2022-04-06",
+    "Kolies_Ausgang": 37770
+  },
+  {
+    "Datum": "2022-04-07",
+    "Kolies_Ausgang": 41602
+  },
+  {
+    "Datum": "2022-04-08",
+    "Kolies_Ausgang": 46403
+  },
+  {
+    "Datum": "2022-04-09",
+    "Kolies_Ausgang": 38462
+  },
+  {
+    "Datum": "2022-04-10",
+    "Kolies_Ausgang": 28013
+  },
+  {
+    "Datum": "2022-04-11",
+    "Kolies_Ausgang": 24670
+  },
+  {
+    "Datum": "2022-04-12",
+    "Kolies_Ausgang": 30369
+  },
+  {
+    "Datum": "2022-04-13",
+    "Kolies_Ausgang": 31356
+  },
+  {
+    "Datum": "2022-04-14",
+    "Kolies_Ausgang": 35798
+  },
+  {
+    "Datum": "2022-04-15",
+    "Kolies_Ausgang": 39430
+  },
+  {
+    "Datum": "2022-04-16",
+    "Kolies_Ausgang": 29140
+  },
+  {
+    "Datum": "2022-04-17",
+    "Kolies_Ausgang": 23502
+  },
+  {
+    "Datum": "2022-04-18",
+    "Kolies_Ausgang": 24583
+  },
+  {
+    "Datum": "2022-04-19",
+    "Kolies_Ausgang": 27252
+  },
+  {
+    "Datum": "2022-04-20",
+    "Kolies_Ausgang": 31579
+  },
+  {
+    "Datum": "2022-04-21",
+    "Kolies_Ausgang": 36824
+  },
+  {
+    "Datum": "2022-04-22",
+    "Kolies_Ausgang": 41424
+  },
+  {
+    "Datum": "2022-04-23",
+    "Kolies_Ausgang": 30671
+  },
+  {
+    "Datum": "2022-04-24",
+    "Kolies_Ausgang": 24543
+  },
+  {
+    "Datum": "2022-04-25",
+    "Kolies_Ausgang": 25848
+  },
+  {
+    "Datum": "2022-04-26",
+    "Kolies_Ausgang": 27919
+  },
+  {
+    "Datum": "2022-04-27",
+    "Kolies_Ausgang": 31517
+  },
+  {
+    "Datum": "2022-04-28",
+    "Kolies_Ausgang": 35052
+  },
+  {
+    "Datum": "2022-04-29",
+    "Kolies_Ausgang": 39048
+  },
+  {
+    "Datum": "2022-04-30",
+    "Kolies_Ausgang": 30288
+  },
+  {
+    "Datum": "2022-05-01",
+    "Kolies_Ausgang": 24872
+  },
+  {
+    "Datum": "2022-05-02",
+    "Kolies_Ausgang": 25178
+  },
+  {
+    "Datum": "2022-05-03",
+    "Kolies_Ausgang": 28563
+  },
+  {
+    "Datum": "2022-05-04",
+    "Kolies_Ausgang": 32860
+  },
+  {
+    "Datum": "2022-05-05",
+    "Kolies_Ausgang": 35911
+  },
+  {
+    "Datum": "2022-05-06",
+    "Kolies_Ausgang": 39353
+  },
+  {
+    "Datum": "2022-05-07",
+    "Kolies_Ausgang": 28797
+  },
+  {
+    "Datum": "2022-05-08",
+    "Kolies_Ausgang": 23903
+  },
+  {
+    "Datum": "2022-05-09",
+    "Kolies_Ausgang": 26159
+  },
+  {
+    "Datum": "2022-05-10",
+    "Kolies_Ausgang": 29172
+  },
+  {
+    "Datum": "2022-05-11",
+    "Kolies_Ausgang": 34067
+  },
+  {
+    "Datum": "2022-05-12",
+    "Kolies_Ausgang": 36290
+  },
+  {
+    "Datum": "2022-05-13",
+    "Kolies_Ausgang": 40282
+  },
+  {
+    "Datum": "2022-05-14",
+    "Kolies_Ausgang": 29184
+  },
+  {
+    "Datum": "2022-05-15",
+    "Kolies_Ausgang": 26890
+  },
+  {
+    "Datum": "2022-05-16",
+    "Kolies_Ausgang": 25336
+  },
+  {
+    "Datum": "2022-05-17",
+    "Kolies_Ausgang": 31164
+  },
+  {
+    "Datum": "2022-05-18",
+    "Kolies_Ausgang": 33921
+  },
+  {
+    "Datum": "2022-05-19",
+    "Kolies_Ausgang": 36096
+  },
+  {
+    "Datum": "2022-05-20",
+    "Kolies_Ausgang": 39717
+  },
+  {
+    "Datum": "2022-05-21",
+    "Kolies_Ausgang": 29864
+  },
+  {
+    "Datum": "2022-05-22",
+    "Kolies_Ausgang": 26270
+  },
+  {
+    "Datum": "2022-05-23",
+    "Kolies_Ausgang": 25183
+  },
+  {
+    "Datum": "2022-05-24",
+    "Kolies_Ausgang": 31105
+  },
+  {
+    "Datum": "2022-05-25",
+    "Kolies_Ausgang": 37842
+  },
+  {
+    "Datum": "2022-05-26",
+    "Kolies_Ausgang": 36654
+  },
+  {
+    "Datum": "2022-05-27",
+    "Kolies_Ausgang": 40462
+  },
+  {
+    "Datum": "2022-05-28",
+    "Kolies_Ausgang": 30770
+  },
+  {
+    "Datum": "2022-05-29",
+    "Kolies_Ausgang": 23971
+  },
+  {
+    "Datum": "2022-05-30",
+    "Kolies_Ausgang": 25892
+  },
+  {
+    "Datum": "2022-05-31",
+    "Kolies_Ausgang": 30854
+  },
+  {
+    "Datum": "2022-06-01",
+    "Kolies_Ausgang": 34273
+  },
+  {
+    "Datum": "2022-06-02",
+    "Kolies_Ausgang": 41326
+  },
+  {
+    "Datum": "2022-06-03",
+    "Kolies_Ausgang": 41099
+  },
+  {
+    "Datum": "2022-06-04",
+    "Kolies_Ausgang": 30284
+  },
+  {
+    "Datum": "2022-06-05",
+    "Kolies_Ausgang": 24591
+  },
+  {
+    "Datum": "2022-06-06",
+    "Kolies_Ausgang": 25592
+  },
+  {
+    "Datum": "2022-06-07",
+    "Kolies_Ausgang": 29638
+  },
+  {
+    "Datum": "2022-06-08",
+    "Kolies_Ausgang": 36551
+  },
+  {
+    "Datum": "2022-06-09",
+    "Kolies_Ausgang": 36826
+  },
+  {
+    "Datum": "2022-06-10",
+    "Kolies_Ausgang": 39820
+  },
+  {
+    "Datum": "2022-06-11",
+    "Kolies_Ausgang": 30566
+  },
+  {
+    "Datum": "2022-06-12",
+    "Kolies_Ausgang": 24407
+  },
+  {
+    "Datum": "2022-06-13",
+    "Kolies_Ausgang": 27114
+  },
+  {
+    "Datum": "2022-06-14",
+    "Kolies_Ausgang": 31887
+  },
+  {
+    "Datum": "2022-06-15",
+    "Kolies_Ausgang": 34034
+  },
+  {
+    "Datum": "2022-06-16",
+    "Kolies_Ausgang": 37482
+  },
+  {
+    "Datum": "2022-06-17",
+    "Kolies_Ausgang": 40612
+  },
+  {
+    "Datum": "2022-06-18",
+    "Kolies_Ausgang": 30276
+  },
+  {
+    "Datum": "2022-06-19",
+    "Kolies_Ausgang": 24602
+  },
+  {
+    "Datum": "2022-06-20",
+    "Kolies_Ausgang": 25716
+  },
+  {
+    "Datum": "2022-06-21",
+    "Kolies_Ausgang": 29699
+  },
+  {
+    "Datum": "2022-06-22",
+    "Kolies_Ausgang": 33107
+  },
+  {
+    "Datum": "2022-06-23",
+    "Kolies_Ausgang": 37786
+  },
+  {
+    "Datum": "2022-06-24",
+    "Kolies_Ausgang": 42291
+  },
+  {
+    "Datum": "2022-06-25",
+    "Kolies_Ausgang": 29908
+  },
+  {
+    "Datum": "2022-06-26",
+    "Kolies_Ausgang": 24652
+  },
+  {
+    "Datum": "2022-06-27",
+    "Kolies_Ausgang": 25919
+  },
+  {
+    "Datum": "2022-06-28",
+    "Kolies_Ausgang": 29698
+  },
+  {
+    "Datum": "2022-06-29",
+    "Kolies_Ausgang": 35194
+  },
+  {
+    "Datum": "2022-06-30",
+    "Kolies_Ausgang": 36252
+  },
+  {
+    "Datum": "2022-07-01",
+    "Kolies_Ausgang": 40804
+  },
+  {
+    "Datum": "2022-07-02",
+    "Kolies_Ausgang": 30403
+  },
+  {
+    "Datum": "2022-07-03",
+    "Kolies_Ausgang": 24588
+  },
+  {
+    "Datum": "2022-07-04",
+    "Kolies_Ausgang": 26399
+  },
+  {
+    "Datum": "2022-07-05",
+    "Kolies_Ausgang": 29424
+  },
+  {
+    "Datum": "2022-07-06",
+    "Kolies_Ausgang": 33747
+  },
+  {
+    "Datum": "2022-07-07",
+    "Kolies_Ausgang": 37356
+  },
+  {
+    "Datum": "2022-07-08",
+    "Kolies_Ausgang": 40395
+  },
+  {
+    "Datum": "2022-07-09",
+    "Kolies_Ausgang": 30731
+  },
+  {
+    "Datum": "2022-07-10",
+    "Kolies_Ausgang": 26225
+  },
+  {
+    "Datum": "2022-07-11",
+    "Kolies_Ausgang": 30074
+  },
+  {
+    "Datum": "2022-07-12",
+    "Kolies_Ausgang": 28977
+  },
+  {
+    "Datum": "2022-07-13",
+    "Kolies_Ausgang": 33389
+  },
+  {
+    "Datum": "2022-07-14",
+    "Kolies_Ausgang": 42856
+  },
+  {
+    "Datum": "2022-07-15",
+    "Kolies_Ausgang": 40865
+  },
+  {
+    "Datum": "2022-07-16",
+    "Kolies_Ausgang": 33009
+  },
+  {
+    "Datum": "2022-07-17",
+    "Kolies_Ausgang": 25101
+  },
+  {
+    "Datum": "2022-07-18",
+    "Kolies_Ausgang": 26095
+  },
+  {
+    "Datum": "2022-07-19",
+    "Kolies_Ausgang": 29401
+  },
+  {
+    "Datum": "2022-07-20",
+    "Kolies_Ausgang": 34317
+  },
+  {
+    "Datum": "2022-07-21",
+    "Kolies_Ausgang": 38273
+  },
+  {
+    "Datum": "2022-07-22",
+    "Kolies_Ausgang": 41104
+  },
+  {
+    "Datum": "2022-07-23",
+    "Kolies_Ausgang": 32054
+  },
+  {
+    "Datum": "2022-07-24",
+    "Kolies_Ausgang": 25284
+  },
+  {
+    "Datum": "2022-07-25",
+    "Kolies_Ausgang": 26557
+  },
+  {
+    "Datum": "2022-07-26",
+    "Kolies_Ausgang": 29759
+  },
+  {
+    "Datum": "2022-07-27",
+    "Kolies_Ausgang": 37514
+  },
+  {
+    "Datum": "2022-07-28",
+    "Kolies_Ausgang": 38166
+  },
+  {
+    "Datum": "2022-07-29",
+    "Kolies_Ausgang": 39788
+  },
+  {
+    "Datum": "2022-07-30",
+    "Kolies_Ausgang": 30945
+  },
+  {
+    "Datum": "2022-07-31",
+    "Kolies_Ausgang": 25818
+  },
+  {
+    "Datum": "2022-08-01",
+    "Kolies_Ausgang": 26264
+  },
+  {
+    "Datum": "2022-08-02",
+    "Kolies_Ausgang": 33804
+  },
+  {
+    "Datum": "2022-08-03",
+    "Kolies_Ausgang": 36202
+  },
+  {
+    "Datum": "2022-08-04",
+    "Kolies_Ausgang": 37599
+  },
+  {
+    "Datum": "2022-08-05",
+    "Kolies_Ausgang": 42046
+  },
+  {
+    "Datum": "2022-08-06",
+    "Kolies_Ausgang": 31958
+  },
+  {
+    "Datum": "2022-08-07",
+    "Kolies_Ausgang": 24712
+  },
+  {
+    "Datum": "2022-08-08",
+    "Kolies_Ausgang": 28037
+  },
+  {
+    "Datum": "2022-08-09",
+    "Kolies_Ausgang": 30073
+  },
+  {
+    "Datum": "2022-08-10",
+    "Kolies_Ausgang": 35760
+  },
+  {
+    "Datum": "2022-08-11",
+    "Kolies_Ausgang": 36749
+  },
+  {
+    "Datum": "2022-08-12",
+    "Kolies_Ausgang": 40280
+  },
+  {
+    "Datum": "2022-08-13",
+    "Kolies_Ausgang": 32063
+  },
+  {
+    "Datum": "2022-08-14",
+    "Kolies_Ausgang": 24545
+  },
+  {
+    "Datum": "2022-08-15",
+    "Kolies_Ausgang": 26997
+  },
+  {
+    "Datum": "2022-08-16",
+    "Kolies_Ausgang": 29004
+  },
+  {
+    "Datum": "2022-08-17",
+    "Kolies_Ausgang": 35957
+  },
+  {
+    "Datum": "2022-08-18",
+    "Kolies_Ausgang": 37001
+  },
+  {
+    "Datum": "2022-08-19",
+    "Kolies_Ausgang": 40392
+  },
+  {
+    "Datum": "2022-08-20",
+    "Kolies_Ausgang": 37458
+  },
+  {
+    "Datum": "2022-08-21",
+    "Kolies_Ausgang": 24871
+  },
+  {
+    "Datum": "2022-08-22",
+    "Kolies_Ausgang": 30011
+  },
+  {
+    "Datum": "2022-08-23",
+    "Kolies_Ausgang": 29770
+  },
+  {
+    "Datum": "2022-08-24",
+    "Kolies_Ausgang": 34231
+  },
+  {
+    "Datum": "2022-08-25",
+    "Kolies_Ausgang": 37443
+  },
+  {
+    "Datum": "2022-08-26",
+    "Kolies_Ausgang": 40270
+  },
+  {
+    "Datum": "2022-08-27",
+    "Kolies_Ausgang": 30981
+  },
+  {
+    "Datum": "2022-08-28",
+    "Kolies_Ausgang": 24458
+  },
+  {
+    "Datum": "2022-08-29",
+    "Kolies_Ausgang": 25653
+  },
+  {
+    "Datum": "2022-08-30",
+    "Kolies_Ausgang": 29088
+  },
+  {
+    "Datum": "2022-08-31",
+    "Kolies_Ausgang": 33210
+  },
+  {
+    "Datum": "2022-09-01",
+    "Kolies_Ausgang": 39655
+  },
+  {
+    "Datum": "2022-09-02",
+    "Kolies_Ausgang": 39823
+  },
+  {
+    "Datum": "2022-09-03",
+    "Kolies_Ausgang": 31496
+  },
+  {
+    "Datum": "2022-09-04",
+    "Kolies_Ausgang": 25256
+  },
+  {
+    "Datum": "2022-09-05",
+    "Kolies_Ausgang": 27306
+  },
+  {
+    "Datum": "2022-09-06",
+    "Kolies_Ausgang": 33139
+  },
+  {
+    "Datum": "2022-09-07",
+    "Kolies_Ausgang": 34566
+  },
+  {
+    "Datum": "2022-09-08",
+    "Kolies_Ausgang": 37273
+  },
+  {
+    "Datum": "2022-09-09",
+    "Kolies_Ausgang": 39012
+  },
+  {
+    "Datum": "2022-09-10",
+    "Kolies_Ausgang": 30661
+  },
+  {
+    "Datum": "2022-09-11",
+    "Kolies_Ausgang": 24928
+  },
+  {
+    "Datum": "2022-09-12",
+    "Kolies_Ausgang": 26158
+  },
+  {
+    "Datum": "2022-09-13",
+    "Kolies_Ausgang": 28462
+  },
+  {
+    "Datum": "2022-09-14",
+    "Kolies_Ausgang": 34230
+  },
+  {
+    "Datum": "2022-09-15",
+    "Kolies_Ausgang": 37334
+  },
+  {
+    "Datum": "2022-09-16",
+    "Kolies_Ausgang": 44110
+  },
+  {
+    "Datum": "2022-09-17",
+    "Kolies_Ausgang": 32876
+  },
+  {
+    "Datum": "2022-09-18",
+    "Kolies_Ausgang": 25233
+  },
+  {
+    "Datum": "2022-09-19",
+    "Kolies_Ausgang": 25938
+  },
+  {
+    "Datum": "2022-09-20",
+    "Kolies_Ausgang": 30489
+  },
+  {
+    "Datum": "2022-09-21",
+    "Kolies_Ausgang": 32829
+  },
+  {
+    "Datum": "2022-09-22",
+    "Kolies_Ausgang": 35779
+  },
+  {
+    "Datum": "2022-09-23",
+    "Kolies_Ausgang": 40391
+  },
+  {
+    "Datum": "2022-09-24",
+    "Kolies_Ausgang": 30820
+  },
+  {
+    "Datum": "2022-09-25",
+    "Kolies_Ausgang": 25157
+  },
+  {
+    "Datum": "2022-09-26",
+    "Kolies_Ausgang": 25838
+  },
+  {
+    "Datum": "2022-09-27",
+    "Kolies_Ausgang": 28857
+  },
+  {
+    "Datum": "2022-09-28",
+    "Kolies_Ausgang": 33416
+  },
+  {
+    "Datum": "2022-09-29",
+    "Kolies_Ausgang": 36076
+  },
+  {
+    "Datum": "2022-09-30",
+    "Kolies_Ausgang": 43576
+  },
+  {
+    "Datum": "2022-10-01",
+    "Kolies_Ausgang": 33093
+  },
+  {
+    "Datum": "2022-10-02",
+    "Kolies_Ausgang": 24264
+  },
+  {
+    "Datum": "2022-10-03",
+    "Kolies_Ausgang": 27145
+  },
+  {
+    "Datum": "2022-10-04",
+    "Kolies_Ausgang": 28621
+  },
+  {
+    "Datum": "2022-10-05",
+    "Kolies_Ausgang": 32916
+  },
+  {
+    "Datum": "2022-10-06",
+    "Kolies_Ausgang": 37199
+  },
+  {
+    "Datum": "2022-10-07",
+    "Kolies_Ausgang": 42341
+  },
+  {
+    "Datum": "2022-10-08",
+    "Kolies_Ausgang": 30688
+  },
+  {
+    "Datum": "2022-10-09",
+    "Kolies_Ausgang": 24599
+  },
+  {
+    "Datum": "2022-10-10",
+    "Kolies_Ausgang": 26847
+  },
+  {
+    "Datum": "2022-10-11",
+    "Kolies_Ausgang": 29381
+  },
+  {
+    "Datum": "2022-10-12",
+    "Kolies_Ausgang": 32796
+  },
+  {
+    "Datum": "2022-10-13",
+    "Kolies_Ausgang": 35409
+  },
+  {
+    "Datum": "2022-10-14",
+    "Kolies_Ausgang": 39016
+  },
+  {
+    "Datum": "2022-10-15",
+    "Kolies_Ausgang": 33213
+  },
+  {
+    "Datum": "2022-10-16",
+    "Kolies_Ausgang": 24436
+  },
+  {
+    "Datum": "2022-10-17",
+    "Kolies_Ausgang": 25474
+  },
+  {
+    "Datum": "2022-10-18",
+    "Kolies_Ausgang": 30185
+  },
+  {
+    "Datum": "2022-10-19",
+    "Kolies_Ausgang": 32184
+  },
+  {
+    "Datum": "2022-10-20",
+    "Kolies_Ausgang": 36289
+  },
+  {
+    "Datum": "2022-10-21",
+    "Kolies_Ausgang": 39133
+  },
+  {
+    "Datum": "2022-10-22",
+    "Kolies_Ausgang": 30031
+  },
+  {
+    "Datum": "2022-10-23",
+    "Kolies_Ausgang": 26166
+  },
+  {
+    "Datum": "2022-10-24",
+    "Kolies_Ausgang": 27619
+  },
+  {
+    "Datum": "2022-10-25",
+    "Kolies_Ausgang": 28616
+  },
+  {
+    "Datum": "2022-10-26",
+    "Kolies_Ausgang": 33231
+  },
+  {
+    "Datum": "2022-10-27",
+    "Kolies_Ausgang": 35288
+  },
+  {
+    "Datum": "2022-10-28",
+    "Kolies_Ausgang": 38757
+  },
+  {
+    "Datum": "2022-10-29",
+    "Kolies_Ausgang": 29634
+  },
+  {
+    "Datum": "2022-10-30",
+    "Kolies_Ausgang": 26475
+  },
+  {
+    "Datum": "2022-10-31",
+    "Kolies_Ausgang": 25327
+  },
+  {
+    "Datum": "2022-11-01",
+    "Kolies_Ausgang": 27959
+  },
+  {
+    "Datum": "2022-11-02",
+    "Kolies_Ausgang": 32109
+  },
+  {
+    "Datum": "2022-11-03",
+    "Kolies_Ausgang": 35754
+  },
+  {
+    "Datum": "2022-11-04",
+    "Kolies_Ausgang": 38851
+  },
+  {
+    "Datum": "2022-11-05",
+    "Kolies_Ausgang": 30093
+  },
+  {
+    "Datum": "2022-11-06",
+    "Kolies_Ausgang": 24056
+  },
+  {
+    "Datum": "2022-11-07",
+    "Kolies_Ausgang": 25653
+  },
+  {
+    "Datum": "2022-11-08",
+    "Kolies_Ausgang": 28168
+  },
+  {
+    "Datum": "2022-11-09",
+    "Kolies_Ausgang": 31752
+  },
+  {
+    "Datum": "2022-11-10",
+    "Kolies_Ausgang": 35896
+  },
+  {
+    "Datum": "2022-11-11",
+    "Kolies_Ausgang": 38613
+  },
+  {
+    "Datum": "2022-11-12",
+    "Kolies_Ausgang": 29509
+  },
+  {
+    "Datum": "2022-11-13",
+    "Kolies_Ausgang": 23443
+  },
+  {
+    "Datum": "2022-11-14",
+    "Kolies_Ausgang": 24637
+  },
+  {
+    "Datum": "2022-11-15",
+    "Kolies_Ausgang": 27468
+  },
+  {
+    "Datum": "2022-11-16",
+    "Kolies_Ausgang": 33900
+  },
+  {
+    "Datum": "2022-11-17",
+    "Kolies_Ausgang": 36810
+  },
+  {
+    "Datum": "2022-11-18",
+    "Kolies_Ausgang": 38766
+  },
+  {
+    "Datum": "2022-11-19",
+    "Kolies_Ausgang": 28634
+  },
+  {
+    "Datum": "2022-11-20",
+    "Kolies_Ausgang": 24236
+  },
+  {
+    "Datum": "2022-11-21",
+    "Kolies_Ausgang": 24004
+  },
+  {
+    "Datum": "2022-11-22",
+    "Kolies_Ausgang": 27567
+  },
+  {
+    "Datum": "2022-11-23",
+    "Kolies_Ausgang": 32103
+  },
+  {
+    "Datum": "2022-11-24",
+    "Kolies_Ausgang": 35106
+  },
+  {
+    "Datum": "2022-11-25",
+    "Kolies_Ausgang": 37873
+  },
+  {
+    "Datum": "2022-11-26",
+    "Kolies_Ausgang": 29273
+  },
+  {
+    "Datum": "2022-11-27",
+    "Kolies_Ausgang": 23176
+  },
+  {
+    "Datum": "2022-11-28",
+    "Kolies_Ausgang": 24311
+  },
+  {
+    "Datum": "2022-11-29",
+    "Kolies_Ausgang": 27756
+  },
+  {
+    "Datum": "2022-11-30",
+    "Kolies_Ausgang": 30449
+  },
+  {
+    "Datum": "2022-12-01",
+    "Kolies_Ausgang": 35088
+  },
+  {
+    "Datum": "2022-12-02",
+    "Kolies_Ausgang": 38614
+  },
+  {
+    "Datum": "2022-12-03",
+    "Kolies_Ausgang": 28135
+  },
+  {
+    "Datum": "2022-12-04",
+    "Kolies_Ausgang": 22501
+  },
+  {
+    "Datum": "2022-12-05",
+    "Kolies_Ausgang": 31856
+  },
+  {
+    "Datum": "2022-12-06",
+    "Kolies_Ausgang": 34136
+  },
+  {
+    "Datum": "2022-12-07",
+    "Kolies_Ausgang": 38776
+  },
+  {
+    "Datum": "2022-12-08",
+    "Kolies_Ausgang": 43530
+  },
+  {
+    "Datum": "2022-12-09",
+    "Kolies_Ausgang": 45967
+  },
+  {
+    "Datum": "2022-12-10",
+    "Kolies_Ausgang": 35989
+  },
+  {
+    "Datum": "2022-12-11",
+    "Kolies_Ausgang": 29678
+  },
+  {
+    "Datum": "2022-12-12",
+    "Kolies_Ausgang": 34315
+  },
+  {
+    "Datum": "2022-12-13",
+    "Kolies_Ausgang": 33522
+  },
+  {
+    "Datum": "2022-12-14",
+    "Kolies_Ausgang": 38450
+  },
+  {
+    "Datum": "2022-12-15",
+    "Kolies_Ausgang": 43011
+  },
+  {
+    "Datum": "2022-12-16",
+    "Kolies_Ausgang": 45728
+  },
+  {
+    "Datum": "2022-12-17",
+    "Kolies_Ausgang": 34807
+  },
+  {
+    "Datum": "2022-12-18",
+    "Kolies_Ausgang": 27847
+  },
+  {
+    "Datum": "2022-12-19",
+    "Kolies_Ausgang": 29432
+  },
+  {
+    "Datum": "2022-12-20",
+    "Kolies_Ausgang": 40574
+  },
+  {
+    "Datum": "2022-12-21",
+    "Kolies_Ausgang": 37699
+  },
+  {
+    "Datum": "2022-12-22",
+    "Kolies_Ausgang": 42176
+  },
+  {
+    "Datum": "2022-12-23",
+    "Kolies_Ausgang": 47739
+  },
+  {
+    "Datum": "2022-12-24",
+    "Kolies_Ausgang": 35274
+  },
+  {
+    "Datum": "2022-12-25",
+    "Kolies_Ausgang": 28184
+  },
+  {
+    "Datum": "2022-12-26",
+    "Kolies_Ausgang": 23390
+  },
+  {
+    "Datum": "2022-12-27",
+    "Kolies_Ausgang": 27228
+  },
+  {
+    "Datum": "2022-12-28",
+    "Kolies_Ausgang": 31318
+  },
+  {
+    "Datum": "2022-12-29",
+    "Kolies_Ausgang": 33915
+  },
+  {
+    "Datum": "2022-12-30",
+    "Kolies_Ausgang": 36526
+  },
+  {
+    "Datum": "2022-12-31",
+    "Kolies_Ausgang": 30743
+  },
+  {
+    "Datum": "2023-01-01",
+    "Kolies_Ausgang": 22619
+  },
+  {
+    "Datum": "2023-01-02",
+    "Kolies_Ausgang": 24399
+  },
+  {
+    "Datum": "2023-01-03",
+    "Kolies_Ausgang": 26501
+  },
+  {
+    "Datum": "2023-01-04",
+    "Kolies_Ausgang": 31175
+  },
+  {
+    "Datum": "2023-01-05",
+    "Kolies_Ausgang": 34872
+  },
+  {
+    "Datum": "2023-01-06",
+    "Kolies_Ausgang": 40400
+  },
+  {
+    "Datum": "2023-01-07",
+    "Kolies_Ausgang": 28657
+  },
+  {
+    "Datum": "2023-01-08",
+    "Kolies_Ausgang": 22726
+  },
+  {
+    "Datum": "2023-01-09",
+    "Kolies_Ausgang": 24081
+  },
+  {
+    "Datum": "2023-01-10",
+    "Kolies_Ausgang": 28279
+  },
+  {
+    "Datum": "2023-01-11",
+    "Kolies_Ausgang": 31828
+  },
+  {
+    "Datum": "2023-01-12",
+    "Kolies_Ausgang": 34669
+  },
+  {
+    "Datum": "2023-01-13",
+    "Kolies_Ausgang": 35921
+  },
+  {
+    "Datum": "2023-01-14",
+    "Kolies_Ausgang": 28016
+  },
+  {
+    "Datum": "2023-01-15",
+    "Kolies_Ausgang": 22600
+  },
+  {
+    "Datum": "2023-01-16",
+    "Kolies_Ausgang": 26094
+  },
+  {
+    "Datum": "2023-01-17",
+    "Kolies_Ausgang": 26785
+  },
+  {
+    "Datum": "2023-01-18",
+    "Kolies_Ausgang": 30470
+  },
+  {
+    "Datum": "2023-01-19",
+    "Kolies_Ausgang": 34077
+  },
+  {
+    "Datum": "2023-01-20",
+    "Kolies_Ausgang": 37224
+  },
+  {
+    "Datum": "2023-01-21",
+    "Kolies_Ausgang": 28286
+  },
+  {
+    "Datum": "2023-01-22",
+    "Kolies_Ausgang": 23063
+  },
+  {
+    "Datum": "2023-01-23",
+    "Kolies_Ausgang": 23545
+  },
+  {
+    "Datum": "2023-01-24",
+    "Kolies_Ausgang": 27454
+  },
+  {
+    "Datum": "2023-01-25",
+    "Kolies_Ausgang": 31068
+  },
+  {
+    "Datum": "2023-01-26",
+    "Kolies_Ausgang": 34395
+  },
+  {
+    "Datum": "2023-01-27",
+    "Kolies_Ausgang": 37941
+  },
+  {
+    "Datum": "2023-01-28",
+    "Kolies_Ausgang": 28361
+  },
+  {
+    "Datum": "2023-01-29",
+    "Kolies_Ausgang": 24902
+  },
+  {
+    "Datum": "2023-01-30",
+    "Kolies_Ausgang": 23343
+  },
+  {
+    "Datum": "2023-01-31",
+    "Kolies_Ausgang": 27557
+  },
+  {
+    "Datum": "2023-02-01",
+    "Kolies_Ausgang": 30179
+  },
+  {
+    "Datum": "2023-02-02",
+    "Kolies_Ausgang": 36564
+  },
+  {
+    "Datum": "2023-02-03",
+    "Kolies_Ausgang": 37935
+  },
+  {
+    "Datum": "2023-02-04",
+    "Kolies_Ausgang": 29380
+  },
+  {
+    "Datum": "2023-02-05",
+    "Kolies_Ausgang": 22218
+  },
+  {
+    "Datum": "2023-02-06",
+    "Kolies_Ausgang": 24632
+  },
+  {
+    "Datum": "2023-02-07",
+    "Kolies_Ausgang": 27273
+  },
+  {
+    "Datum": "2023-02-08",
+    "Kolies_Ausgang": 31500
+  },
+  {
+    "Datum": "2023-02-09",
+    "Kolies_Ausgang": 35055
+  },
+  {
+    "Datum": "2023-02-10",
+    "Kolies_Ausgang": 39993
+  },
+  {
+    "Datum": "2023-02-11",
+    "Kolies_Ausgang": 28583
+  },
+  {
+    "Datum": "2023-02-12",
+    "Kolies_Ausgang": 22553
+  },
+  {
+    "Datum": "2023-02-13",
+    "Kolies_Ausgang": 23615
+  },
+  {
+    "Datum": "2023-02-14",
+    "Kolies_Ausgang": 28345
+  },
+  {
+    "Datum": "2023-02-15",
+    "Kolies_Ausgang": 33378
+  },
+  {
+    "Datum": "2023-02-16",
+    "Kolies_Ausgang": 34731
+  },
+  {
+    "Datum": "2023-02-17",
+    "Kolies_Ausgang": 37398
+  },
+  {
+    "Datum": "2023-02-18",
+    "Kolies_Ausgang": 29838
+  },
+  {
+    "Datum": "2023-02-19",
+    "Kolies_Ausgang": 22587
+  },
+  {
+    "Datum": "2023-02-20",
+    "Kolies_Ausgang": 24362
+  },
+  {
+    "Datum": "2023-02-21",
+    "Kolies_Ausgang": 27879
+  },
+  {
+    "Datum": "2023-02-22",
+    "Kolies_Ausgang": 31098
+  },
+  {
+    "Datum": "2023-02-23",
+    "Kolies_Ausgang": 37843
+  },
+  {
+    "Datum": "2023-02-24",
+    "Kolies_Ausgang": 37264
+  },
+  {
+    "Datum": "2023-02-25",
+    "Kolies_Ausgang": 28949
+  },
+  {
+    "Datum": "2023-02-26",
+    "Kolies_Ausgang": 24876
+  },
+  {
+    "Datum": "2023-02-27",
+    "Kolies_Ausgang": 24533
+  },
+  {
+    "Datum": "2023-02-28",
+    "Kolies_Ausgang": 28263
+  },
+  {
+    "Datum": "2023-03-01",
+    "Kolies_Ausgang": 33572
+  },
+  {
+    "Datum": "2023-03-02",
+    "Kolies_Ausgang": 34008
+  },
+  {
+    "Datum": "2023-03-03",
+    "Kolies_Ausgang": 38003
+  },
+  {
+    "Datum": "2023-03-04",
+    "Kolies_Ausgang": 28162
+  },
+  {
+    "Datum": "2023-03-05",
+    "Kolies_Ausgang": 23178
+  },
+  {
+    "Datum": "2023-03-06",
+    "Kolies_Ausgang": 24221
+  },
+  {
+    "Datum": "2023-03-07",
+    "Kolies_Ausgang": 29362
+  },
+  {
+    "Datum": "2023-03-08",
+    "Kolies_Ausgang": 31449
+  },
+  {
+    "Datum": "2023-03-09",
+    "Kolies_Ausgang": 34326
+  },
+  {
+    "Datum": "2023-03-10",
+    "Kolies_Ausgang": 37824
+  },
+  {
+    "Datum": "2023-03-11",
+    "Kolies_Ausgang": 30159
+  },
+  {
+    "Datum": "2023-03-12",
+    "Kolies_Ausgang": 23361
+  },
+  {
+    "Datum": "2023-03-13",
+    "Kolies_Ausgang": 24425
+  },
+  {
+    "Datum": "2023-03-14",
+    "Kolies_Ausgang": 27469
+  },
+  {
+    "Datum": "2023-03-15",
+    "Kolies_Ausgang": 32511
+  },
+  {
+    "Datum": "2023-03-16",
+    "Kolies_Ausgang": 37612
+  },
+  {
+    "Datum": "2023-03-17",
+    "Kolies_Ausgang": 39773
+  },
+  {
+    "Datum": "2023-03-18",
+    "Kolies_Ausgang": 29557
+  },
+  {
+    "Datum": "2023-03-19",
+    "Kolies_Ausgang": 24012
+  },
+  {
+    "Datum": "2023-03-20",
+    "Kolies_Ausgang": 31475
+  },
+  {
+    "Datum": "2023-03-21",
+    "Kolies_Ausgang": 34494
+  },
+  {
+    "Datum": "2023-03-22",
+    "Kolies_Ausgang": 39110
+  },
+  {
+    "Datum": "2023-03-23",
+    "Kolies_Ausgang": 43434
+  },
+  {
+    "Datum": "2023-03-24",
+    "Kolies_Ausgang": 50721
+  },
+  {
+    "Datum": "2023-03-25",
+    "Kolies_Ausgang": 37105
+  },
+  {
+    "Datum": "2023-03-26",
+    "Kolies_Ausgang": 29416
+  },
+  {
+    "Datum": "2023-03-27",
+    "Kolies_Ausgang": 31003
+  },
+  {
+    "Datum": "2023-03-28",
+    "Kolies_Ausgang": 35891
+  },
+  {
+    "Datum": "2023-03-29",
+    "Kolies_Ausgang": 39708
+  },
+  {
+    "Datum": "2023-03-30",
+    "Kolies_Ausgang": 43741
+  },
+  {
+    "Datum": "2023-03-31",
+    "Kolies_Ausgang": 49349
+  },
+  {
+    "Datum": "2023-04-01",
+    "Kolies_Ausgang": 39970
+  },
+  {
+    "Datum": "2023-04-02",
+    "Kolies_Ausgang": 29825
+  },
+  {
+    "Datum": "2023-04-03",
+    "Kolies_Ausgang": 31714
+  },
+  {
+    "Datum": "2023-04-04",
+    "Kolies_Ausgang": 35361
+  },
+  {
+    "Datum": "2023-04-05",
+    "Kolies_Ausgang": 42158
+  },
+  {
+    "Datum": "2023-04-06",
+    "Kolies_Ausgang": 45284
+  },
+  {
+    "Datum": "2023-04-07",
+    "Kolies_Ausgang": 48151
+  },
+  {
+    "Datum": "2023-04-08",
+    "Kolies_Ausgang": 36422
+  },
+  {
+    "Datum": "2023-04-09",
+    "Kolies_Ausgang": 31842
+  },
+  {
+    "Datum": "2023-04-10",
+    "Kolies_Ausgang": 24882
+  },
+  {
+    "Datum": "2023-04-11",
+    "Kolies_Ausgang": 29830
+  },
+  {
+    "Datum": "2023-04-12",
+    "Kolies_Ausgang": 33089
+  },
+  {
+    "Datum": "2023-04-13",
+    "Kolies_Ausgang": 36204
+  },
+  {
+    "Datum": "2023-04-14",
+    "Kolies_Ausgang": 39045
+  },
+  {
+    "Datum": "2023-04-15",
+    "Kolies_Ausgang": 30032
+  },
+  {
+    "Datum": "2023-04-16",
+    "Kolies_Ausgang": 24549
+  },
+  {
+    "Datum": "2023-04-17",
+    "Kolies_Ausgang": 25685
+  },
+  {
+    "Datum": "2023-04-18",
+    "Kolies_Ausgang": 28313
+  },
+  {
+    "Datum": "2023-04-19",
+    "Kolies_Ausgang": 31828
+  },
+  {
+    "Datum": "2023-04-20",
+    "Kolies_Ausgang": 40528
+  },
+  {
+    "Datum": "2023-04-21",
+    "Kolies_Ausgang": 40089
+  },
+  {
+    "Datum": "2023-04-22",
+    "Kolies_Ausgang": 30240
+  },
+  {
+    "Datum": "2023-04-23",
+    "Kolies_Ausgang": 23387
+  },
+  {
+    "Datum": "2023-04-24",
+    "Kolies_Ausgang": 26640
+  },
+  {
+    "Datum": "2023-04-25",
+    "Kolies_Ausgang": 28993
+  },
+  {
+    "Datum": "2023-04-26",
+    "Kolies_Ausgang": 32174
+  },
+  {
+    "Datum": "2023-04-27",
+    "Kolies_Ausgang": 36078
+  },
+  {
+    "Datum": "2023-04-28",
+    "Kolies_Ausgang": 39404
+  },
+  {
+    "Datum": "2023-04-29",
+    "Kolies_Ausgang": 29822
+  },
+  {
+    "Datum": "2023-04-30",
+    "Kolies_Ausgang": 24306
+  },
+  {
+    "Datum": "2023-05-01",
+    "Kolies_Ausgang": 26642
+  },
+  {
+    "Datum": "2023-05-02",
+    "Kolies_Ausgang": 28773
+  },
+  {
+    "Datum": "2023-05-03",
+    "Kolies_Ausgang": 37148
+  },
+  {
+    "Datum": "2023-05-04",
+    "Kolies_Ausgang": 39257
+  },
+  {
+    "Datum": "2023-05-05",
+    "Kolies_Ausgang": 40091
+  },
+  {
+    "Datum": "2023-05-06",
+    "Kolies_Ausgang": 30989
+  },
+  {
+    "Datum": "2023-05-07",
+    "Kolies_Ausgang": 24818
+  },
+  {
+    "Datum": "2023-05-08",
+    "Kolies_Ausgang": 25831
+  },
+  {
+    "Datum": "2023-05-09",
+    "Kolies_Ausgang": 29530
+  },
+  {
+    "Datum": "2023-05-10",
+    "Kolies_Ausgang": 37923
+  },
+  {
+    "Datum": "2023-05-11",
+    "Kolies_Ausgang": 36325
+  },
+  {
+    "Datum": "2023-05-12",
+    "Kolies_Ausgang": 40528
+  },
+  {
+    "Datum": "2023-05-13",
+    "Kolies_Ausgang": 32487
+  },
+  {
+    "Datum": "2023-05-14",
+    "Kolies_Ausgang": 25588
+  },
+  {
+    "Datum": "2023-05-15",
+    "Kolies_Ausgang": 26206
+  },
+  {
+    "Datum": "2023-05-16",
+    "Kolies_Ausgang": 30045
+  },
+  {
+    "Datum": "2023-05-17",
+    "Kolies_Ausgang": 33528
+  },
+  {
+    "Datum": "2023-05-18",
+    "Kolies_Ausgang": 37431
+  },
+  {
+    "Datum": "2023-05-19",
+    "Kolies_Ausgang": 40275
+  },
+  {
+    "Datum": "2023-05-20",
+    "Kolies_Ausgang": 30055
+  },
+  {
+    "Datum": "2023-05-21",
+    "Kolies_Ausgang": 24174
+  },
+  {
+    "Datum": "2023-05-22",
+    "Kolies_Ausgang": 25918
+  },
+  {
+    "Datum": "2023-05-23",
+    "Kolies_Ausgang": 30875
+  },
+  {
+    "Datum": "2023-05-24",
+    "Kolies_Ausgang": 33516
+  },
+  {
+    "Datum": "2023-05-25",
+    "Kolies_Ausgang": 38138
+  },
+  {
+    "Datum": "2023-05-26",
+    "Kolies_Ausgang": 40618
+  },
+  {
+    "Datum": "2023-05-27",
+    "Kolies_Ausgang": 32822
+  },
+  {
+    "Datum": "2023-05-28",
+    "Kolies_Ausgang": 29444
+  },
+  {
+    "Datum": "2023-05-29",
+    "Kolies_Ausgang": 25809
+  },
+  {
+    "Datum": "2023-05-30",
+    "Kolies_Ausgang": 30416
+  },
+  {
+    "Datum": "2023-05-31",
+    "Kolies_Ausgang": 34008
+  },
+  {
+    "Datum": "2023-06-01",
+    "Kolies_Ausgang": 36698
+  },
+  {
+    "Datum": "2023-06-02",
+    "Kolies_Ausgang": 41060
+  },
+  {
+    "Datum": "2023-06-03",
+    "Kolies_Ausgang": 35268
+  },
+  {
+    "Datum": "2023-06-04",
+    "Kolies_Ausgang": 25188
+  },
+  {
+    "Datum": "2023-06-05",
+    "Kolies_Ausgang": 27195
+  },
+  {
+    "Datum": "2023-06-06",
+    "Kolies_Ausgang": 29820
+  },
+  {
+    "Datum": "2023-06-07",
+    "Kolies_Ausgang": 35237
+  },
+  {
+    "Datum": "2023-06-08",
+    "Kolies_Ausgang": 37751
+  },
+  {
+    "Datum": "2023-06-09",
+    "Kolies_Ausgang": 42070
+  },
+  {
+    "Datum": "2023-06-10",
+    "Kolies_Ausgang": 30949
+  },
+  {
+    "Datum": "2023-06-11",
+    "Kolies_Ausgang": 25652
+  },
+  {
+    "Datum": "2023-06-12",
+    "Kolies_Ausgang": 26833
+  },
+  {
+    "Datum": "2023-06-13",
+    "Kolies_Ausgang": 30678
+  },
+  {
+    "Datum": "2023-06-14",
+    "Kolies_Ausgang": 34411
+  },
+  {
+    "Datum": "2023-06-15",
+    "Kolies_Ausgang": 37600
+  },
+  {
+    "Datum": "2023-06-16",
+    "Kolies_Ausgang": 48182
+  },
+  {
+    "Datum": "2023-06-17",
+    "Kolies_Ausgang": 33578
+  },
+  {
+    "Datum": "2023-06-18",
+    "Kolies_Ausgang": 25315
+  },
+  {
+    "Datum": "2023-06-19",
+    "Kolies_Ausgang": 26636
+  },
+  {
+    "Datum": "2023-06-20",
+    "Kolies_Ausgang": 31374
+  },
+  {
+    "Datum": "2023-06-21",
+    "Kolies_Ausgang": 34866
+  },
+  {
+    "Datum": "2023-06-22",
+    "Kolies_Ausgang": 39557
+  },
+  {
+    "Datum": "2023-06-23",
+    "Kolies_Ausgang": 41322
+  },
+  {
+    "Datum": "2023-06-24",
+    "Kolies_Ausgang": 32764
+  },
+  {
+    "Datum": "2023-06-25",
+    "Kolies_Ausgang": 25697
+  },
+  {
+    "Datum": "2023-06-26",
+    "Kolies_Ausgang": 27464
+  },
+  {
+    "Datum": "2023-06-27",
+    "Kolies_Ausgang": 30407
+  },
+  {
+    "Datum": "2023-06-28",
+    "Kolies_Ausgang": 35423
+  },
+  {
+    "Datum": "2023-06-29",
+    "Kolies_Ausgang": 37700
+  },
+  {
+    "Datum": "2023-06-30",
+    "Kolies_Ausgang": 41045
+  },
+  {
+    "Datum": "2023-07-01",
+    "Kolies_Ausgang": 32073
+  },
+  {
+    "Datum": "2023-07-02",
+    "Kolies_Ausgang": 25457
+  },
+  {
+    "Datum": "2023-07-03",
+    "Kolies_Ausgang": 26550
+  },
+  {
+    "Datum": "2023-07-04",
+    "Kolies_Ausgang": 30738
+  },
+  {
+    "Datum": "2023-07-05",
+    "Kolies_Ausgang": 38795
+  },
+  {
+    "Datum": "2023-07-06",
+    "Kolies_Ausgang": 37600
+  },
+  {
+    "Datum": "2023-07-07",
+    "Kolies_Ausgang": 42144
+  },
+  {
+    "Datum": "2023-07-08",
+    "Kolies_Ausgang": 31491
+  },
+  {
+    "Datum": "2023-07-09",
+    "Kolies_Ausgang": 27349
+  },
+  {
+    "Datum": "2023-07-10",
+    "Kolies_Ausgang": 27162
+  },
+  {
+    "Datum": "2023-07-11",
+    "Kolies_Ausgang": 30501
+  },
+  {
+    "Datum": "2023-07-12",
+    "Kolies_Ausgang": 34230
+  },
+  {
+    "Datum": "2023-07-13",
+    "Kolies_Ausgang": 38921
+  },
+  {
+    "Datum": "2023-07-14",
+    "Kolies_Ausgang": 42643
+  },
+  {
+    "Datum": "2023-07-15",
+    "Kolies_Ausgang": 38367
+  },
+  {
+    "Datum": "2023-07-16",
+    "Kolies_Ausgang": 25654
+  },
+  {
+    "Datum": "2023-07-17",
+    "Kolies_Ausgang": 31278
+  },
+  {
+    "Datum": "2023-07-18",
+    "Kolies_Ausgang": 32028
+  },
+  {
+    "Datum": "2023-07-19",
+    "Kolies_Ausgang": 34678
+  },
+  {
+    "Datum": "2023-07-20",
+    "Kolies_Ausgang": 39359
+  },
+  {
+    "Datum": "2023-07-21",
+    "Kolies_Ausgang": 42142
+  },
+  {
+    "Datum": "2023-07-22",
+    "Kolies_Ausgang": 31479
+  },
+  {
+    "Datum": "2023-07-23",
+    "Kolies_Ausgang": 25871
+  },
+  {
+    "Datum": "2023-07-24",
+    "Kolies_Ausgang": 27161
+  },
+  {
+    "Datum": "2023-07-25",
+    "Kolies_Ausgang": 30853
+  },
+  {
+    "Datum": "2023-07-26",
+    "Kolies_Ausgang": 35385
+  },
+  {
+    "Datum": "2023-07-27",
+    "Kolies_Ausgang": 38255
+  },
+  {
+    "Datum": "2023-07-28",
+    "Kolies_Ausgang": 43191
+  },
+  {
+    "Datum": "2023-07-29",
+    "Kolies_Ausgang": 32698
+  },
+  {
+    "Datum": "2023-07-30",
+    "Kolies_Ausgang": 25580
+  },
+  {
+    "Datum": "2023-07-31",
+    "Kolies_Ausgang": 27298
+  },
+  {
+    "Datum": "2023-08-01",
+    "Kolies_Ausgang": 31898
+  },
+  {
+    "Datum": "2023-08-02",
+    "Kolies_Ausgang": 35004
+  },
+  {
+    "Datum": "2023-08-03",
+    "Kolies_Ausgang": 43165
+  },
+  {
+    "Datum": "2023-08-04",
+    "Kolies_Ausgang": 48448
+  },
+  {
+    "Datum": "2023-08-05",
+    "Kolies_Ausgang": 35821
+  },
+  {
+    "Datum": "2023-08-06",
+    "Kolies_Ausgang": 27274
+  },
+  {
+    "Datum": "2023-08-07",
+    "Kolies_Ausgang": 27332
+  },
+  {
+    "Datum": "2023-08-08",
+    "Kolies_Ausgang": 33480
+  },
+  {
+    "Datum": "2023-08-09",
+    "Kolies_Ausgang": 34667
+  },
+  {
+    "Datum": "2023-08-10",
+    "Kolies_Ausgang": 38075
+  },
+  {
+    "Datum": "2023-08-11",
+    "Kolies_Ausgang": 44760
+  },
+  {
+    "Datum": "2023-08-12",
+    "Kolies_Ausgang": 32009
+  },
+  {
+    "Datum": "2023-08-13",
+    "Kolies_Ausgang": 25584
+  },
+  {
+    "Datum": "2023-08-14",
+    "Kolies_Ausgang": 26978
+  },
+  {
+    "Datum": "2023-08-15",
+    "Kolies_Ausgang": 30668
+  },
+  {
+    "Datum": "2023-08-16",
+    "Kolies_Ausgang": 35529
+  },
+  {
+    "Datum": "2023-08-17",
+    "Kolies_Ausgang": 38366
+  },
+  {
+    "Datum": "2023-08-18",
+    "Kolies_Ausgang": 42818
+  },
+  {
+    "Datum": "2023-08-19",
+    "Kolies_Ausgang": 32174
+  },
+  {
+    "Datum": "2023-08-20",
+    "Kolies_Ausgang": 25316
+  },
+  {
+    "Datum": "2023-08-21",
+    "Kolies_Ausgang": 26810
+  },
+  {
+    "Datum": "2023-08-22",
+    "Kolies_Ausgang": 31121
+  },
+  {
+    "Datum": "2023-08-23",
+    "Kolies_Ausgang": 34555
+  },
+  {
+    "Datum": "2023-08-24",
+    "Kolies_Ausgang": 38204
+  },
+  {
+    "Datum": "2023-08-25",
+    "Kolies_Ausgang": 41055
+  },
+  {
+    "Datum": "2023-08-26",
+    "Kolies_Ausgang": 31705
+  },
+  {
+    "Datum": "2023-08-27",
+    "Kolies_Ausgang": 24570
+  },
+  {
+    "Datum": "2023-08-28",
+    "Kolies_Ausgang": 26976
+  },
+  {
+    "Datum": "2023-08-29",
+    "Kolies_Ausgang": 30351
+  },
+  {
+    "Datum": "2023-08-30",
+    "Kolies_Ausgang": 34997
+  },
+  {
+    "Datum": "2023-08-31",
+    "Kolies_Ausgang": 38548
+  },
+  {
+    "Datum": "2023-09-01",
+    "Kolies_Ausgang": 41272
+  },
+  {
+    "Datum": "2023-09-02",
+    "Kolies_Ausgang": 32403
+  },
+  {
+    "Datum": "2023-09-03",
+    "Kolies_Ausgang": 25009
+  },
+  {
+    "Datum": "2023-09-04",
+    "Kolies_Ausgang": 26826
+  },
+  {
+    "Datum": "2023-09-05",
+    "Kolies_Ausgang": 29618
+  },
+  {
+    "Datum": "2023-09-06",
+    "Kolies_Ausgang": 36216
+  },
+  {
+    "Datum": "2023-09-07",
+    "Kolies_Ausgang": 40072
+  },
+  {
+    "Datum": "2023-09-08",
+    "Kolies_Ausgang": 41202
+  },
+  {
+    "Datum": "2023-09-09",
+    "Kolies_Ausgang": 30949
+  },
+  {
+    "Datum": "2023-09-10",
+    "Kolies_Ausgang": 26155
+  },
+  {
+    "Datum": "2023-09-11",
+    "Kolies_Ausgang": 26822
+  },
+  {
+    "Datum": "2023-09-12",
+    "Kolies_Ausgang": 32031
+  },
+  {
+    "Datum": "2023-09-13",
+    "Kolies_Ausgang": 34123
+  },
+  {
+    "Datum": "2023-09-14",
+    "Kolies_Ausgang": 37510
+  },
+  {
+    "Datum": "2023-09-15",
+    "Kolies_Ausgang": 40686
+  },
+  {
+    "Datum": "2023-09-16",
+    "Kolies_Ausgang": 32096
+  },
+  {
+    "Datum": "2023-09-17",
+    "Kolies_Ausgang": 24787
+  },
+  {
+    "Datum": "2023-09-18",
+    "Kolies_Ausgang": 26822
+  },
+  {
+    "Datum": "2023-09-19",
+    "Kolies_Ausgang": 30060
+  },
+  {
+    "Datum": "2023-09-20",
+    "Kolies_Ausgang": 37085
+  },
+  {
+    "Datum": "2023-09-21",
+    "Kolies_Ausgang": 39808
+  },
+  {
+    "Datum": "2023-09-22",
+    "Kolies_Ausgang": 41505
+  },
+  {
+    "Datum": "2023-09-23",
+    "Kolies_Ausgang": 32087
+  },
+  {
+    "Datum": "2023-09-24",
+    "Kolies_Ausgang": 24536
+  },
+  {
+    "Datum": "2023-09-25",
+    "Kolies_Ausgang": 26300
+  },
+  {
+    "Datum": "2023-09-26",
+    "Kolies_Ausgang": 32325
+  },
+  {
+    "Datum": "2023-09-27",
+    "Kolies_Ausgang": 33493
+  },
+  {
+    "Datum": "2023-09-28",
+    "Kolies_Ausgang": 36601
+  },
+  {
+    "Datum": "2023-09-29",
+    "Kolies_Ausgang": 41697
+  },
+  {
+    "Datum": "2023-09-30",
+    "Kolies_Ausgang": 31604
+  },
+  {
+    "Datum": "2023-10-01",
+    "Kolies_Ausgang": 27860
+  },
+  {
+    "Datum": "2023-10-02",
+    "Kolies_Ausgang": 25418
+  },
+  {
+    "Datum": "2023-10-03",
+    "Kolies_Ausgang": 28718
+  },
+  {
+    "Datum": "2023-10-04",
+    "Kolies_Ausgang": 34812
+  },
+  {
+    "Datum": "2023-10-05",
+    "Kolies_Ausgang": 40147
+  },
+  {
+    "Datum": "2023-10-06",
+    "Kolies_Ausgang": 40774
+  },
+  {
+    "Datum": "2023-10-07",
+    "Kolies_Ausgang": 33824
+  },
+  {
+    "Datum": "2023-10-08",
+    "Kolies_Ausgang": 24723
+  },
+  {
+    "Datum": "2023-10-09",
+    "Kolies_Ausgang": 28904
+  },
+  {
+    "Datum": "2023-10-10",
+    "Kolies_Ausgang": 31664
+  },
+  {
+    "Datum": "2023-10-11",
+    "Kolies_Ausgang": 33572
+  },
+  {
+    "Datum": "2023-10-12",
+    "Kolies_Ausgang": 36222
+  },
+  {
+    "Datum": "2023-10-13",
+    "Kolies_Ausgang": 41275
+  },
+  {
+    "Datum": "2023-10-14",
+    "Kolies_Ausgang": 30407
+  },
+  {
+    "Datum": "2023-10-15",
+    "Kolies_Ausgang": 25028
+  },
+  {
+    "Datum": "2023-10-16",
+    "Kolies_Ausgang": 26248
+  },
+  {
+    "Datum": "2023-10-17",
+    "Kolies_Ausgang": 28365
+  },
+  {
+    "Datum": "2023-10-18",
+    "Kolies_Ausgang": 33524
+  },
+  {
+    "Datum": "2023-10-19",
+    "Kolies_Ausgang": 35575
+  },
+  {
+    "Datum": "2023-10-20",
+    "Kolies_Ausgang": 43146
+  },
+  {
+    "Datum": "2023-10-21",
+    "Kolies_Ausgang": 30346
+  },
+  {
+    "Datum": "2023-10-22",
+    "Kolies_Ausgang": 24494
+  },
+  {
+    "Datum": "2023-10-23",
+    "Kolies_Ausgang": 27770
+  },
+  {
+    "Datum": "2023-10-24",
+    "Kolies_Ausgang": 29056
+  },
+  {
+    "Datum": "2023-10-25",
+    "Kolies_Ausgang": 32404
+  },
+  {
+    "Datum": "2023-10-26",
+    "Kolies_Ausgang": 36174
+  },
+  {
+    "Datum": "2023-10-27",
+    "Kolies_Ausgang": 40496
+  },
+  {
+    "Datum": "2023-10-28",
+    "Kolies_Ausgang": 30388
+  },
+  {
+    "Datum": "2023-10-29",
+    "Kolies_Ausgang": 25873
+  },
+  {
+    "Datum": "2023-10-30",
+    "Kolies_Ausgang": 25641
+  },
+  {
+    "Datum": "2023-10-31",
+    "Kolies_Ausgang": 27743
+  },
+  {
+    "Datum": "2023-11-01",
+    "Kolies_Ausgang": 32611
+  },
+  {
+    "Datum": "2023-11-02",
+    "Kolies_Ausgang": 36364
+  },
+  {
+    "Datum": "2023-11-03",
+    "Kolies_Ausgang": 39292
+  },
+  {
+    "Datum": "2023-11-04",
+    "Kolies_Ausgang": 30138
+  },
+  {
+    "Datum": "2023-11-05",
+    "Kolies_Ausgang": 23717
+  },
+  {
+    "Datum": "2023-11-06",
+    "Kolies_Ausgang": 25733
+  },
+  {
+    "Datum": "2023-11-07",
+    "Kolies_Ausgang": 32053
+  },
+  {
+    "Datum": "2023-11-08",
+    "Kolies_Ausgang": 35517
+  },
+  {
+    "Datum": "2023-11-09",
+    "Kolies_Ausgang": 35698
+  },
+  {
+    "Datum": "2023-11-10",
+    "Kolies_Ausgang": 39219
+  },
+  {
+    "Datum": "2023-11-11",
+    "Kolies_Ausgang": 30454
+  },
+  {
+    "Datum": "2023-11-12",
+    "Kolies_Ausgang": 24305
+  },
+  {
+    "Datum": "2023-11-13",
+    "Kolies_Ausgang": 27151
+  },
+  {
+    "Datum": "2023-11-14",
+    "Kolies_Ausgang": 28643
+  },
+  {
+    "Datum": "2023-11-15",
+    "Kolies_Ausgang": 34663
+  },
+  {
+    "Datum": "2023-11-16",
+    "Kolies_Ausgang": 39156
+  },
+  {
+    "Datum": "2023-11-17",
+    "Kolies_Ausgang": 39364
+  },
+  {
+    "Datum": "2023-11-18",
+    "Kolies_Ausgang": 30708
+  },
+  {
+    "Datum": "2023-11-19",
+    "Kolies_Ausgang": 26307
+  },
+  {
+    "Datum": "2023-11-20",
+    "Kolies_Ausgang": 25500
+  },
+  {
+    "Datum": "2023-11-21",
+    "Kolies_Ausgang": 28911
+  },
+  {
+    "Datum": "2023-11-22",
+    "Kolies_Ausgang": 34404
+  },
+  {
+    "Datum": "2023-11-23",
+    "Kolies_Ausgang": 35999
+  },
+  {
+    "Datum": "2023-11-24",
+    "Kolies_Ausgang": 39187
+  },
+  {
+    "Datum": "2023-11-25",
+    "Kolies_Ausgang": 33674
+  },
+  {
+    "Datum": "2023-11-26",
+    "Kolies_Ausgang": 23243
+  },
+  {
+    "Datum": "2023-11-27",
+    "Kolies_Ausgang": 26931
+  },
+  {
+    "Datum": "2023-11-28",
+    "Kolies_Ausgang": 31694
+  },
+  {
+    "Datum": "2023-11-29",
+    "Kolies_Ausgang": 32663
+  },
+  {
+    "Datum": "2023-11-30",
+    "Kolies_Ausgang": 36375
+  },
+  {
+    "Datum": "2023-12-01",
+    "Kolies_Ausgang": 41776
+  },
+  {
+    "Datum": "2023-12-02",
+    "Kolies_Ausgang": 29080
+  },
+  {
+    "Datum": "2023-12-03",
+    "Kolies_Ausgang": 24640
+  },
+  {
+    "Datum": "2023-12-04",
+    "Kolies_Ausgang": 31300
+  },
+  {
+    "Datum": "2023-12-05",
+    "Kolies_Ausgang": 34870
+  },
+  {
+    "Datum": "2023-12-06",
+    "Kolies_Ausgang": 42394
+  },
+  {
+    "Datum": "2023-12-07",
+    "Kolies_Ausgang": 45095
+  },
+  {
+    "Datum": "2023-12-08",
+    "Kolies_Ausgang": 48274
+  },
+  {
+    "Datum": "2023-12-09",
+    "Kolies_Ausgang": 36907
+  },
+  {
+    "Datum": "2023-12-10",
+    "Kolies_Ausgang": 29461
+  },
+  {
+    "Datum": "2023-12-11",
+    "Kolies_Ausgang": 30151
+  },
+  {
+    "Datum": "2023-12-12",
+    "Kolies_Ausgang": 39507
+  },
+  {
+    "Datum": "2023-12-13",
+    "Kolies_Ausgang": 40485
+  },
+  {
+    "Datum": "2023-12-14",
+    "Kolies_Ausgang": 43391
+  },
+  {
+    "Datum": "2023-12-15",
+    "Kolies_Ausgang": 47047
+  },
+  {
+    "Datum": "2023-12-16",
+    "Kolies_Ausgang": 40753
+  },
+  {
+    "Datum": "2023-12-17",
+    "Kolies_Ausgang": 30301
+  },
+  {
+    "Datum": "2023-12-18",
+    "Kolies_Ausgang": 36206
+  },
+  {
+    "Datum": "2023-12-19",
+    "Kolies_Ausgang": 34371
+  },
+  {
+    "Datum": "2023-12-20",
+    "Kolies_Ausgang": 38777
+  },
+  {
+    "Datum": "2023-12-21",
+    "Kolies_Ausgang": 43366
+  },
+  {
+    "Datum": "2023-12-22",
+    "Kolies_Ausgang": 47713
+  },
+  {
+    "Datum": "2023-12-23",
+    "Kolies_Ausgang": 36307
+  },
+  {
+    "Datum": "2023-12-24",
+    "Kolies_Ausgang": 28221
+  },
+  {
+    "Datum": "2023-12-25",
+    "Kolies_Ausgang": 24495
+  },
+  {
+    "Datum": "2023-12-26",
+    "Kolies_Ausgang": 27649
+  },
+  {
+    "Datum": "2023-12-27",
+    "Kolies_Ausgang": 36143
+  },
+  {
+    "Datum": "2023-12-28",
+    "Kolies_Ausgang": 38919
+  },
+  {
+    "Datum": "2023-12-29",
+    "Kolies_Ausgang": 41782
+  },
+  {
+    "Datum": "2023-12-30",
+    "Kolies_Ausgang": 29333
+  },
+  {
+    "Datum": "2023-12-31",
+    "Kolies_Ausgang": 23495
+  }
+]
